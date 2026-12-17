@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asser Almasry, AI Engineer</title>
+<meta name="claude:search" content="Personal portfolio website of an AI engineer in a bright Microsoft Fluent festival style: flowing orange, green, cyan, blue and violet ribbon waves behind a frosted glass panel with a portrait, gradient headline text, ribbon and bloom backgrounds behind each section, rounded cards for services, a sideways-scrolling project gallery with screenshots, experience, publications, certificates and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.27/dist/lenis.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f7fb,#11111c);--card:light-dark(#ffffff,#1c1c2b);--ink:light-dark(#1a1a2e,#f2f2f8);--mute:light-dark(#5a5a72,#a9a9c2);--line:light-dark(#e6e6f0,#2c2c40);--glass:light-dark(rgba(255,255,255,.72),rgba(28,28,43,.72));--blue:light-dark(#0067b8,#4cc2ff);--btn:#0067b8;--g1:linear-gradient(90deg,#5b2ea6,#c239b3);--sh:0 1px 2px rgba(20,20,60,.06),0 12px 36px rgba(20,20,60,.08)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI Variable Text","Segoe UI",Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Segoe UI Variable Display","Segoe UI",Inter,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0;letter-spacing:-.015em}
+h2{font-size:clamp(32px,4.4vw,56px);margin-bottom:clamp(24px,3vw,44px)}
+a{color:var(--blue)}img{max-width:100%;display:block}
+.w{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(64px,8vw,120px)}
+.grad{background:var(--g1);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-block;font-size:14px;font-weight:600;color:var(--blue);margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px/1 inherit;font-family:inherit;text-decoration:none;border:1.5px solid transparent;cursor:pointer;background:var(--btn);color:#fff;transition:background .2s,box-shadow .2s}
+.btn:hover{background:#005a9e;box-shadow:0 6px 18px rgba(0,103,184,.3)}
+.btn.o{background:var(--card);color:var(--ink);border-color:var(--line)}.btn.o:hover{border-color:var(--blue)}
+:focus-visible{outline:3px solid #c239b3;outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;z-index:20}.skip:focus{left:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<style>
+.top{position:fixed;inset:12px 0 auto;z-index:10;pointer-events:none}
+.top .bar{max-width:1240px;margin:0 auto;width:calc(100% - 2*max(4vw,16px));display:flex;align-items:center;gap:22px;min-height:56px;padding:0 10px 0 20px;border-radius:999px;background:var(--glass);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);border:1px solid light-dark(rgba(255,255,255,.9),rgba(255,255,255,.08));box-shadow:var(--sh);pointer-events:auto;font-size:15px}
+.top .me{font-weight:600;text-decoration:none;color:var(--ink);margin-right:auto;font-size:17px}
+.top nav{display:flex;gap:4px}
+.top nav a{color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:999px}.top nav a:hover{background:light-dark(#efeff7,#2a2a3e)}
+.top .clock{color:var(--mute);font-size:14px;white-space:nowrap}
+.top .btn{min-height:40px;padding:0 18px;font-size:15px}
+@media(max-width:860px){.top nav,.top .clock{display:none}}
+</style>
+<header class="top"><div class="bar">
+ <a class="me" href="#main">Asser Almasry</a>
+ <nav aria-label="Sections"><a href="#services">Services</a><a href="#work">Work</a><a href="#path">Experience</a><a href="#research">Research</a></nav>
+ <span class="clock">Cairo · <span id="clk">--:--</span></span>
+ <a class="btn" href="#contact">Hire me</a>
+</div></header>
+
+<main id="main">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="rib" viewBox="0 0 1600 900"><path fill="url(#gc)" d="M-120 250C220 150 520 430 900 360S1420 560 1720 520L1720 640C1400 700 1180 470 900 490S260 340 -120 400Z"/><path fill="url(#go)" d="M-120 690C300 480 620 880 1010 640S1500 290 1720 430L1720 540C1490 390 1310 720 1010 770S320 640 -120 840Z"/><path fill="url(#gv)" d="M620 -40C900 160 1180 40 1660 190L1660 340C1260 190 1010 330 640 90Z"/><g fill="none" stroke="url(#gy)" stroke-width="1.4"><path d="M-120 700C300 500 620 900 1010 660S1500 310 1720 450"/><path d="M-120 714C300 514 620 914 1010 674S1500 324 1720 464"/><path d="M-120 728C300 528 620 928 1010 688S1500 338 1720 478"/><path d="M-120 266C220 166 520 446 900 376S1420 576 1720 536"/><path d="M-120 280C220 180 520 460 900 390S1420 590 1720 550"/></g></symbol><linearGradient id="ringg" x1="0" x2="1"><stop offset="0" stop-color="#5b2ea6"/><stop offset=".5" stop-color="#0067b8"/><stop offset="1" stop-color="#00a4ef"/></linearGradient><symbol id="bloom" viewBox="0 0 600 600"><defs><radialGradient id="bl1"><stop offset="0" stop-color="#00a4ef" stop-opacity=".55"/><stop offset="1" stop-color="#00a4ef" stop-opacity="0"/></radialGradient><radialGradient id="bl2"><stop offset="0" stop-color="#c239b3" stop-opacity=".45"/><stop offset="1" stop-color="#c239b3" stop-opacity="0"/></radialGradient><radialGradient id="bl3"><stop offset="0" stop-color="#ffb900" stop-opacity=".45"/><stop offset="1" stop-color="#ffb900" stop-opacity="0"/></radialGradient></defs><circle cx="220" cy="260" r="220" fill="url(#bl1)"/><circle cx="380" cy="220" r="200" fill="url(#bl2)"/><circle cx="300" cy="400" r="190" fill="url(#bl3)"/></symbol></svg>
+
+<style>
+.hero{position:relative;overflow:hidden;padding:clamp(110px,12vw,150px) 0 clamp(120px,12vw,170px);background:light-dark(linear-gradient(160deg,#fff6ee,#eef5ff 55%,#f6efff),linear-gradient(160deg,#1a1424,#111a2a 55%,#1a1228))}
+.waves{position:absolute;inset:0;width:100%;height:100%}
+.waves g{will-change:transform}
+:root[data-theme=dark] .hero .waves{opacity:.55}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hero .waves{opacity:.55}}
+.glass{position:relative;background:var(--glass);backdrop-filter:blur(26px) saturate(160%);-webkit-backdrop-filter:blur(26px) saturate(160%);border:1px solid light-dark(rgba(255,255,255,.95),rgba(255,255,255,.1));border-radius:32px;box-shadow:0 24px 70px rgba(40,30,90,.18)}
+.hero .glass{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding:clamp(24px,4vw,56px);align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:500;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 10px;margin-bottom:22px}
+.status i{width:9px;height:9px;border-radius:50%;background:#13a10e;box-shadow:0 0 0 4px #13a10e2e}
+.hero h1{font-size:clamp(46px,7vw,92px);letter-spacing:-.03em}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ch{display:inline-block}
+.role{font-family:"Segoe UI Variable Display","Segoe UI",Inter,sans-serif;font-size:clamp(20px,2.3vw,30px);font-weight:600;margin:6px 0 18px;line-height:1.25}
+.lede{font-size:clamp(17px,1.4vw,19px);color:var(--mute);max-width:46ch;margin:0 0 10px}
+.doing{font-size:15px;color:var(--mute);margin:0 0 26px}
+.doing span{color:var(--ink);font-weight:600;background:linear-gradient(transparent 62%,#ffb90055 0)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.pic{position:relative}
+.pic .frame{border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:#e8e8f0;box-shadow:0 18px 44px rgba(40,30,90,.22)}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.pic .lbl{position:absolute;left:-18px;bottom:24px;background:var(--card);border-radius:16px;padding:12px 16px;box-shadow:var(--sh);font-size:13px;line-height:1.35;max-width:220px;border:1px solid var(--line)}
+.pic .lbl b{display:block;font-size:22px;font-weight:700}
+@media(max-width:860px){.hero .glass{grid-template-columns:1fr}.pic{max-width:380px}}
+</style>
+<section class="hero" aria-label="Introduction">
+ <svg class="waves" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+   <linearGradient id="go" x1="0" x2="1"><stop offset="0" stop-color="#ff4f1a"/><stop offset=".55" stop-color="#ff8c00"/><stop offset="1" stop-color="#ffc83d"/></linearGradient>
+   <linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#7fba00"/><stop offset="1" stop-color="#c8ec7a"/></linearGradient>
+   <linearGradient id="gc" x1="0" x2="1"><stop offset="0" stop-color="#0067b8"/><stop offset=".5" stop-color="#00a4ef"/><stop offset="1" stop-color="#5ee0ff"/></linearGradient>
+   <linearGradient id="gv" x1="0" x2="1"><stop offset="0" stop-color="#6b3fd4"/><stop offset=".6" stop-color="#a24fd6"/><stop offset="1" stop-color="#e05fc0"/></linearGradient>
+   <linearGradient id="gy" x1="0" x2="1"><stop offset="0" stop-color="#ffe7b0" stop-opacity=".1"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient>
+  </defs>
+  <g class="wv" data-d="1"><path fill="url(#gg)" d="M620 -40C900 160 1180 40 1660 190L1660 340C1260 190 1010 330 640 90Z"/></g>
+  <g class="wv" data-d="-1"><path fill="url(#gc)" d="M-120 250C220 150 520 430 900 360S1420 560 1720 520L1720 640C1400 700 1180 470 900 490S260 340 -120 400Z"/></g>
+  <g class="wv" data-d="1"><path fill="url(#go)" d="M-120 690C300 480 620 880 1010 640S1500 290 1720 430L1720 540C1490 390 1310 720 1010 770S320 640 -120 840Z"/></g>
+  <g class="wv" data-d="-1"><path fill="url(#gv)" d="M-120 860C380 760 820 990 1220 820S1600 740 1720 790L1720 1000L-120 1000Z"/></g>
+  <g class="wv" data-d="1" fill="none" stroke="url(#gy)" stroke-width="1.4"><path d="M-120 700C300 500 620 900 1010 660S1500 310 1720 450"/><path d="M-120 712C300 512 620 912 1010 672S1500 322 1720 462"/><path d="M-120 724C300 524 620 924 1010 684S1500 334 1720 474"/><path d="M-120 736C300 536 620 936 1010 696S1500 346 1720 486"/><path d="M-120 270C220 170 520 450 900 380S1420 580 1720 540"/><path d="M-120 282C220 182 520 462 900 392S1420 592 1720 552"/><path d="M-120 294C220 194 520 474 900 404S1420 604 1720 564"/></g>
+ </svg>
+ <div class="w">
+  <div class="glass">
+   <div>
+    <div class="status"><i aria-hidden="true"></i>Open to freelance projects</div>
+    <h1 aria-label="Asser Almasry"><span class="ln" aria-hidden="true">Asser</span><span class="ln" aria-hidden="true">Almasry</span></h1>
+    <p class="role"><span class="grad">AI Engineer</span> · RAG chatbots, AI agents and computer vision</p>
+    <p class="lede">I build AI that answers from your documents and models that understand your images.</p>
+    <p class="doing">Based in Cairo. Right now I'm working on <span id="scr">RAG chatbots</span>.</p>
+    <div class="cta"><a class="btn mag" href="#contact">Start a project</a><a class="btn o mag" href="#work">See my work</a></div>
+   </div>
+   <div class="pic"><div class="frame"><img src="asser.jpg" alt="Portrait of Asser Almasry smiling, in a black shirt"></div><div class="lbl"><b class="grad">900/1000</b>Microsoft Azure AI Apps &amp; Agents exam (AI-103)</div></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.nums{margin-top:clamp(-96px,-7vw,-60px);position:relative;z-index:2}
+.nums .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.nums div.n{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--sh)}
+.nums b{display:block;font-family:"Segoe UI Variable Display","Segoe UI",Inter,sans-serif;font-weight:700;font-size:clamp(36px,4vw,54px);line-height:1;letter-spacing:-.02em;background:var(--gr);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:4px}
+.nums p{margin:8px 0 0;font-size:14px;color:var(--mute)}
+@media(max-width:860px){.nums .w{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="nums" aria-label="In numbers"><div class="w">
+ <div class="n" style="--gr:linear-gradient(90deg,#0067b8,#00a4ef)"><b class="cnt" data-to="6">6</b><p>conference papers published with IEEE</p></div>
+ <div class="n" style="--gr:linear-gradient(90deg,#d83b01,#ff8c00)"><b class="cnt" data-to="0.949" data-dp="3">0.949</b><p>mAP@0.5 from my Swin-YOLO radar detector</p></div>
+ <div class="n" style="--gr:linear-gradient(90deg,#107c10,#7fba00)"><b class="cnt" data-to="14">14</b><p>jobs, internships and research roles across 6 countries</p></div>
+ <div class="n" style="--gr:linear-gradient(90deg,#5b2ea6,#c239b3)"><b class="cnt" data-to="99.2" data-dp="1" data-suf="%">99.2%</b><p>face recognition accuracy on an ESP32 camera board</p></div>
+</div></section>
+
+<style>
+.tick{overflow:hidden;white-space:nowrap;padding-block:16px;margin-top:clamp(48px,6vw,80px);background:linear-gradient(90deg,#5b2ea6,#0067b8 45%,#00a4ef);color:#fff}
+.tick .tr{display:inline-flex;will-change:transform}
+.tick span{font-family:"Segoe UI Variable Display","Segoe UI",Inter,sans-serif;font-weight:600;font-size:clamp(20px,2.4vw,30px);padding-inline:20px;display:inline-flex;align-items:center;gap:40px}
+.tick span::after{content:"";width:8px;height:8px;border-radius:50%;background:#ffffffb0}
+</style>
+<div class="tick" aria-label="Tools I use"><div class="tr" id="tr"></div></div>
+
+<style>
+.deco{position:absolute;pointer-events:none;z-index:0}
+.has-deco{position:relative;overflow:hidden}.has-deco>.w,.has-deco>.hz,.has-deco>.cbox{position:relative;z-index:1}
+.d-svc{width:min(1100px,90vw);height:auto;aspect-ratio:16/9;right:-28vw;top:-6%;opacity:.38;transform:rotate(-12deg)}
+.d-svc2{width:520px;height:520px;left:-180px;bottom:-160px;opacity:.9}
+.d-work{width:120vw;aspect-ratio:16/9;height:auto;left:-10vw;bottom:-55%;opacity:.28;transform:scaleY(-1)}
+.d-path{width:min(1000px,90vw);aspect-ratio:16/9;height:auto;left:-32vw;top:10%;opacity:.3;transform:rotate(18deg) scaleX(-1)}
+.d-path2{width:560px;height:560px;right:-200px;bottom:-120px;opacity:.85}
+.d-res{width:130vw;aspect-ratio:16/9;height:auto;left:-15vw;top:-40%;opacity:.22}
+.d-cert{width:620px;height:620px;right:-220px;top:-180px;opacity:.9}
+.d-cert2{width:min(1100px,95vw);aspect-ratio:16/9;height:auto;left:-38vw;top:-12%;opacity:.28;transform:rotate(-8deg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .deco{opacity:.18}}
+:root[data-theme=dark] .deco{opacity:.18}
+</style>
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.sv{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:var(--sh);overflow:hidden;isolation:isolate;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s;color:var(--ink);font:inherit;text-align:left}
+.sv .glow{position:absolute;inset:-1px;border-radius:inherit;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--sc) 22%,transparent),transparent 55%);opacity:0;transition:opacity .35s;z-index:-1}
+.sv::before{content:"";position:absolute;inset:0;padding:1.5px;border-radius:inherit;background:var(--gr);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .35s}
+.sv:hover,.sv:focus-visible{transform:translateY(-6px);box-shadow:0 2px 6px rgba(20,20,60,.08),0 26px 56px rgba(20,20,60,.16)}
+.sv:hover .glow,.sv:focus-visible .glow,.sv:hover::before,.sv:focus-visible::before{opacity:1}
+.sv:focus-visible{outline:3px solid #c239b3;outline-offset:3px}
+.sv .orb{width:56px;height:56px;border-radius:18px;margin-bottom:20px;background:var(--gr);box-shadow:0 10px 24px -8px var(--sc);display:grid;place-items:center;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.sv .orb svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sv:hover .orb{transform:rotate(-8deg) scale(1.08)}
+.sv h3{font-size:21px;margin-bottom:10px}
+.sv p{margin:0 0 14px;color:var(--mute);font-size:15.5px}
+.sv small{font-size:13px;font-weight:500;color:var(--ink);opacity:.75;margin-bottom:18px}
+.sv .more{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;color:var(--blue)}
+.sv .more svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;transition:transform .3s}
+.sv:hover .more svg{transform:translateX(5px)}
+.blobs{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.blobs i{position:absolute;width:44vw;height:44vw;max-width:620px;max-height:620px;border-radius:50%;opacity:.5;animation:fl 18s ease-in-out infinite alternate}
+.blobs i:nth-child(1){background:radial-gradient(circle,#00a4ef55,transparent 65%);left:-12%;top:10%}
+.blobs i:nth-child(2){background:radial-gradient(circle,#c239b345,transparent 65%);right:-10%;top:30%;animation-duration:22s}
+.blobs i:nth-child(3){background:radial-gradient(circle,#ffb90045,transparent 65%);left:35%;bottom:-25%;animation-duration:26s}
+@keyframes fl{to{transform:translate(6vw,-4vw) scale(1.12)}}
+@media(max-width:960px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svc{grid-template-columns:1fr}}
+dialog.sd{border:0;padding:0;width:min(980px,calc(100% - 24px));max-height:calc(100% - 32px);border-radius:28px;background:var(--card);color:var(--ink);box-shadow:0 40px 120px rgba(20,20,60,.35)}
+dialog.sd::backdrop{background:rgba(20,16,40,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+dialog.sd[open]{animation:dpop .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes dpop{from{opacity:0;transform:translateY(24px) scale(.97)}}
+.sd .band2{height:8px;background:var(--gr)}
+.sd .x{position:absolute;right:16px;top:20px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;cursor:pointer;display:grid;place-items:center}
+.sd .x:hover{background:light-dark(#f1f1f7,#2a2a3e)}
+#sdc{padding:clamp(22px,3.5vw,40px);overflow:auto;max-height:calc(100vh - 60px)}
+.sd .dh{display:flex;align-items:center;gap:16px;margin-bottom:12px;padding-right:50px}
+.sd .orb{width:56px;height:56px;border-radius:18px;background:var(--gr);display:grid;place-items:center;flex:none;box-shadow:0 10px 24px -8px var(--sc)}
+.sd .orb svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sd h3{font-size:clamp(24px,3vw,34px)}
+.sd .lead{color:var(--mute);font-size:17px;margin:0 0 22px;max-width:62ch}
+.sd .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-bottom:24px}
+.sd figure{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.sd figure img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#0b0b12}
+.sd figcaption{font-size:13.5px;color:#4a4a60;padding:10px 14px;background:#fff}
+.sd .cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.sd h4{font-size:15px;margin:0 0 10px;color:var(--blue)}
+.sd ul,.sd ol{margin:0;padding-left:20px}.sd li{margin-bottom:6px}
+.sd .tl{font-size:13.5px;color:var(--mute);margin:20px 0}
+.sd .cta{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:640px){.sd .cols{grid-template-columns:1fr}}
+</style>
+<section id="services" class="band has-deco"><div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div><svg class="deco d-svc" aria-hidden="true"><use href="#rib"/></svg><svg class="deco d-svc2" aria-hidden="true"><use href="#bloom"/></svg><div class="w">
+ <span class="eyebrow">What I can do for you</span>
+ <h2>Things I build for <span class="grad">clients</span></h2>
+ <div class="svc" id="svc"></div>
+ <dialog class="sd" id="sdlg" aria-labelledby="sdt"><div class="band2"></div><button class="x" id="sdx" type="button" aria-label="Close">×</button><div id="sdc" data-lenis-prevent></div></dialog>
+</div></section>
+
+<style>
+#work{background:light-dark(linear-gradient(180deg,#eef3ff,#f7f0ff),linear-gradient(180deg,#141a2c,#1a1428));overflow:hidden}
+.hz{display:flex;gap:20px;padding-inline:max(4vw,16px);padding-bottom:20px}
+.pj{position:relative;flex:0 0 clamp(300px,33vw,440px);background:var(--card);border:1px solid var(--line);border-radius:24px;padding:0 0 24px;display:flex;flex-direction:column;overflow:hidden;box-shadow:var(--sh);--mx:50%;--my:0%}
+.pj::before{content:"";position:absolute;inset:0;background:radial-gradient(360px circle at var(--mx) var(--my),color-mix(in srgb,var(--c) 18%,transparent),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.pj:hover::before{opacity:1}
+.pj .shot{aspect-ratio:16/9;overflow:hidden;background:#0b0b12;border-bottom:1px solid var(--line)}
+.pj .shot img{width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform .6s}
+.pj:hover .shot img{transform:scale(1.04)}
+.pj .shot.fit{background:#fff}.pj .shot.fit img{object-fit:contain;object-position:center;padding:12px}
+.pj .in{padding:22px 24px 0;display:flex;flex-direction:column;flex:1}
+.pj .big{font-family:"Segoe UI Variable Display","Segoe UI",Inter,sans-serif;font-weight:700;font-size:clamp(38px,4vw,52px);line-height:1;letter-spacing:-.02em;background:var(--gc);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:4px}
+.pj .bl{font-size:13px;color:var(--mute);margin:4px 0 16px}
+.pj h3{font-size:21px;margin-bottom:8px}
+.pj p{margin:0 0 14px;color:var(--mute);font-size:15px}
+.pj .st{font-size:13px;color:var(--mute);margin-top:auto;margin-bottom:14px}
+.pj a.code{position:relative;align-self:flex-start}
+.hint{font-size:14px;color:var(--mute);margin:10px 0 0}
+@media(max-width:899px){.hz{flex-direction:column}.pj{flex:none}.hint{display:none}}
+</style>
+<section id="work" class="band has-deco"><svg class="deco d-work" aria-hidden="true"><use href="#rib"/></svg>
+ <div class="w"><span class="eyebrow">Selected work</span><h2>Projects with <span class="grad">real code</span></h2></div>
+ <div class="hz" id="hz"></div>
+ <div class="w"><p class="hint">Keep scrolling, the cards move sideways.</p></div>
+</section>
+
+<style>
+.path{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:clamp(24px,5vw,72px)}
+.path .side{position:sticky;top:104px;align-self:start}
+.path .side p{color:var(--mute);max-width:34ch;margin:0}
+.rows{position:relative;padding-left:40px}
+.rows::before,.rows .prog{content:"";position:absolute;left:13px;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--line)}
+.rows .prog{background:linear-gradient(180deg,#5b2ea6,#0067b8 35%,#00a4ef 60%,#7fba00 80%,#ffb900);transform-origin:top;transform:scaleY(var(--tp,1))}
+.r{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px;margin-bottom:14px;box-shadow:var(--sh);transition:transform .3s,box-shadow .3s,border-color .3s}
+.r:hover{transform:translateX(6px);box-shadow:0 2px 6px rgba(20,20,60,.08),0 20px 44px rgba(20,20,60,.14);border-color:var(--c)}
+.r .dot{position:absolute;left:-35px;top:28px;width:17px;height:17px;border-radius:50%;background:var(--card);border:4px solid var(--c);box-shadow:0 0 0 5px color-mix(in srgb,var(--c) 18%,transparent)}
+.r .bdg{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--g);color:#fff;font-weight:700;font-size:15px;box-shadow:0 8px 18px -8px var(--c)}
+.r .hd{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-bottom:2px}
+.r h3{font-size:18.5px;margin-right:auto}
+.r .d{font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--c) 12%,transparent);color:var(--ink);white-space:nowrap}
+.r .now{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:#e6f4ea;color:#0b6a0b;display:inline-flex;align-items:center;gap:6px}
+.r .now::before{content:"";width:7px;height:7px;border-radius:50%;background:#13a10e;animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #13a10e80}100%{box-shadow:0 0 0 8px #13a10e00}}
+.r .o{font-weight:600;font-size:14.5px;margin:2px 0 6px;color:var(--c2)}
+.r p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:860px){.path{grid-template-columns:1fr}.path .side{position:static}}
+@media(max-width:560px){.rows{padding-left:30px}.rows::before,.rows .prog{left:8px}.r .dot{left:-29px}.r{grid-template-columns:1fr}.r .bdg{width:44px;height:44px}}
+</style>
+<section id="path" class="band has-deco"><svg class="deco d-path" aria-hidden="true"><use href="#rib"/></svg><svg class="deco d-path2" aria-hidden="true"><use href="#bloom"/></svg><div class="w path">
+ <div class="side"><span class="eyebrow">Experience</span><h2>Where I've <span class="grad">worked</span></h2><p>B.Sc. in AI Engineering from Galala University, 2026, in the top 10 of my major. My graduation project got an A+. Since then I've been building AI full time.</p></div>
+ <div class="rows" id="rows"></div>
+</div></section>
+
+<style>
+#research{background:light-dark(#f0f0f7,#161624)}
+.pubs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pb{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;display:flex;flex-direction:column;gap:6px}
+.pb .s{align-self:flex-start;font-size:12px;font-weight:600;border-radius:999px;padding:2px 10px;background:#e6f4ea;color:#0b6a0b}
+.pb .s.a{background:#e8f1fb;color:#004e8c}.pb .s.u{background:#f4ecfb;color:#6b2fa8}
+.pb h3{font-family:inherit;font-size:16.5px;line-height:1.4;letter-spacing:0}
+.pb small{color:var(--mute);font-size:14px}
+.pb a{font-size:14px;font-weight:600;align-self:flex-start;min-height:32px;display:inline-flex;align-items:center}
+@media(max-width:760px){.pubs{grid-template-columns:1fr}}
+</style>
+<section id="research" class="band has-deco"><svg class="deco d-res" aria-hidden="true"><use href="#rib"/></svg><div class="w">
+ <span class="eyebrow">Research</span>
+ <h2>Published <span class="grad">papers</span></h2>
+ <div class="pubs" id="pubs"></div>
+</div></section>
+
+<style>
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ce{position:relative;display:flex;flex-direction:column;background:var(--card);border-radius:22px;padding:22px;box-shadow:var(--sh);overflow:hidden;isolation:isolate;transition:transform .35s,box-shadow .35s}
+.ce::before{content:"";position:absolute;inset:0;padding:1.5px;border-radius:inherit;background:var(--g);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.35;transition:opacity .35s;z-index:-1}
+.ce::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:var(--g);opacity:.12;filter:blur(2px);z-index:-1;transition:transform .5s}
+.ce:hover{transform:translateY(-6px);box-shadow:0 2px 6px rgba(20,20,60,.08),0 24px 50px rgba(20,20,60,.16)}
+.ce:hover::before{opacity:1}.ce:hover::after{transform:scale(1.25)}
+.ce .chead{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.ce .logo{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--g);color:#fff;font-weight:700;font-size:15px;letter-spacing:.02em;box-shadow:0 8px 18px -8px rgba(0,0,0,.5)}
+.ce .iss{font-size:13px;font-weight:600;color:var(--mute)}
+.ce .ring{width:54px;height:54px;margin-left:auto}
+.ce .ring circle{fill:none;stroke-width:4.5}
+.ce .ring .bg{stroke:var(--line)}
+.ce .ring .fg{stroke:url(#ringg);stroke-linecap:round;transform:rotate(-90deg);transform-origin:50% 50%;stroke-dasharray:113.1;stroke-dashoffset:calc(113.1 - 113.1 * var(--p,0))}
+.ce .ring text{font-size:10.5px;font-weight:700;fill:var(--ink)}
+.ce h3{font-size:18px;line-height:1.3;margin-bottom:6px}
+.ce p{margin:0 0 16px;font-size:14px;color:var(--mute)}
+.ce .ft{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px}
+.ce .ft a{font-weight:600;font-size:14px;text-decoration:none;min-height:36px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;background:light-dark(#eef4fb,#1f2a3a);color:var(--blue)}
+.ce .ft a:hover{background:var(--blue);color:#fff}
+.ce.feat{grid-column:span 2;padding:28px;background:light-dark(linear-gradient(120deg,#ffffff 40%,#eaf4ff),linear-gradient(120deg,#1c1c2b 40%,#10243a))}
+.ce.feat .logo{width:56px;height:56px;font-size:17px;border-radius:16px}
+.ce.feat .ring{width:96px;height:96px}.ce.feat .ring text{font-size:9.5px}
+.ce.feat h3{font-size:clamp(21px,2.1vw,27px);max-width:24ch}
+.ce.feat p{font-size:15px}
+.ce:last-child{grid-column:1/-1}
+@media(max-width:960px){.certs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.certs{grid-template-columns:1fr}.ce.feat{grid-column:auto}}
+</style>
+<section id="certs" class="band has-deco"><svg class="deco d-cert" aria-hidden="true"><use href="#bloom"/></svg><svg class="deco d-cert2" aria-hidden="true"><use href="#rib"/></svg><div class="w">
+ <span class="eyebrow">Certificates you can check</span>
+ <h2>Verified <span class="grad">credentials</span></h2>
+ <div class="certs" id="certlist"></div>
+</div></section>
+
+<style>
+#contact{padding-bottom:40px}
+.cbox{position:relative;overflow:hidden;border-radius:36px;padding:clamp(28px,5vw,72px);background:linear-gradient(120deg,#5b2ea6,#0067b8 45%,#00a4ef 75%,#7fba00)}
+.cbox .waves{opacity:.55}
+.cbox .glass{padding:clamp(24px,4vw,48px);max-width:820px}
+.cbox h2{font-size:clamp(36px,5.4vw,68px);margin-bottom:16px}
+.cbox p{font-size:clamp(17px,1.4vw,19px);color:var(--mute);margin:0 0 24px;max-width:48ch}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-bottom:26px}
+.mail a.addr{font-size:clamp(19px,2.4vw,28px);font-weight:600;text-decoration:none;overflow-wrap:anywhere;color:var(--ink);border-bottom:3px solid #c239b3}
+.chs{display:flex;flex-wrap:wrap;gap:10px}
+.chs a{display:inline-flex;flex-direction:column;gap:1px;padding:10px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;min-height:44px}
+.chs a span{font-weight:400;font-size:13px;color:var(--mute)}
+.chs a:hover{border-color:var(--blue)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13px;color:var(--mute);margin-top:28px}
+</style>
+<section id="contact" class="band"><div class="w">
+ <div class="cbox">
+  <svg class="waves" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="wv2" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.4"><path d="M-120 700C300 500 620 900 1010 660S1500 310 1720 450"/><path d="M-120 720C300 520 620 920 1010 680S1500 330 1720 470"/><path d="M-120 740C300 540 620 940 1010 700S1500 350 1720 490"/><path d="M-120 760C300 560 620 960 1010 720S1500 370 1720 510"/><path d="M-120 250C220 150 520 430 900 360S1420 560 1720 520"/><path d="M-120 270C220 170 520 450 900 380S1420 580 1720 540"/></g></svg>
+  <div class="glass">
+   <span class="eyebrow">Contact</span>
+   <h2>Let's build something <span class="grad">together</span></h2>
+   <p>Send me a few lines about what you want to build. I'll reply with how I'd do it, what it costs and how long it takes. English or Arabic, both fine.</p>
+   <div class="mail"><a class="addr" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aseralmasry429@gmail.com">aseralmasry429@gmail.com</a><button class="btn mag" type="button" id="cp">Copy email</button></div>
+   <div class="chs">
+    <a href="https://wa.me/201002838445">WhatsApp<span>+20 100 283 8445</span></a>
+    <a href="https://www.linkedin.com/in/asser-almasry/">LinkedIn<span>asser-almasry</span></a>
+    <a href="https://github.com/AsserAlmasry">GitHub<span>AsserAlmasry</span></a>
+    <a href="https://scholar.google.com/citations?user=jPFhxTIAAAAJ&amp;hl=en">Google Scholar<span>Papers</span></a>
+    <a href="https://www.credly.com/users/aser-almasry/">Credly<span>Badges</span></a>
+   </div>
+  </div>
+ </div>
+ <div class="foot"><span>© 2026 Asser Almasry</span><span>Heliopolis, Cairo</span></div>
+</div></section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+/* data */
+const tools=['Python','PyTorch','LangChain','RAG','YOLO','Vision Transformers','OpenCV','FastAPI','Docker','Kubernetes','Neo4j','ChromaDB','Hugging Face','Azure AI','NVIDIA Jetson','scikit-learn'];
+const svc=[
+ {t:'Chatbots that answer from your files',ic:'chat',p:'Give it your PDFs, price list or help pages. It answers customers in Arabic or English and says which page the answer came from, so you can check it.',tools:'LangChain, LlamaIndex, ChromaDB, OpenAI, Llama, Gemini. WhatsApp or web.',
+  get:['A chatbot that answers only from your documents, with the source shown','Arabic and English support','A web chat page or WhatsApp connection','A short guide so your team can add new documents'],
+  how:['You send the files and 5 real customer questions','I build and test the bot on those questions','You try it, I adjust, then I deploy it'],
+  img:[['p-tutor.jpg','My Llama 3.3 English tutor, answering from 1,781 documents'],['p-contract.png','Architecture of my contract Q&A assistant with cited answers']]},
+ {t:'Agents for the repetitive work',ic:'agent',p:'Reading invoices, pulling fields into a sheet, writing the weekly summary. If someone on your team does it by copy and paste, an agent can usually take most of it.',tools:'Multi-tool agents, Semantic Kernel, FastAPI, your existing APIs.',
+  get:['An agent that reads your documents or inbox and does the task end to end','Output where you need it: a sheet, an email, a report or your system','A log of every step, so you can see what it did'],
+  how:['We map the task as it is done today, step by step','I build the agent on a sample of real data','It runs next to your team for a week before it takes over'],
+  img:[['p-medai.jpg','MedAI Insight: perception, OCR, rules, knowledge graph and LLM layers working as one pipeline']]},
+ {t:'Computer vision on your images',ic:'eye',p:'Detection, segmentation and classification trained on your own data. I have trained models on radar images, chest X-rays, cattle and wheat leaves, with heatmaps that show why the model decided what it did.',tools:'YOLOv8 to v12, ViT, Swin, DETR, Grad-CAM.',
+  get:['A model trained and tested on your images, with accuracy numbers','Labelled data, if you don\'t have it yet','A simple app or API to run it on new images','Heatmaps that explain the model\'s decisions'],
+  how:['You share sample images and what should be found','I label, train and compare several models','You get the best one, the scores and the code'],
+  img:[['p-swinyolo.jpg','Swin-YOLO finding aircraft in noisy radar images (0.949 mAP@0.5)'],['p-cowfarm-multi.jpg','Ten cows detected and identified in one barn camera frame, each with its own ID and colour']]},
+ {t:'AI on small devices',ic:'chip',p:'Models that run on the device itself, in real time, without a cloud bill. My face recognition model runs at 15 FPS on an ESP32 camera board.',tools:'NVIDIA Jetson, Raspberry Pi, ESP32-CAM, TensorRT, quantization.',
+  get:['A model shrunk to fit your device without losing much accuracy','Real-time speed measured on the actual hardware','Setup instructions for the device'],
+  how:['Tell me the device and the speed you need','I compress and convert the model (quantization, TensorRT)','I test it on the hardware and hand it over'],
+  img:[['p-cowfarm-multi.jpg','Live barn frame with every cow tracked by ID, the kind of output my livestock models produce']]},
+ {t:'Data analysis and forecasting',ic:'chart',p:'Cleaning a messy spreadsheet, finding what drives your numbers and forecasting the next few months, written up so a manager can act on it.',tools:'Pandas, scikit-learn, XGBoost, LSTM, ARIMA.',
+  get:['Clean, documented data','Charts that answer your actual question','A forecast with an honest error range','A short written summary in plain language'],
+  how:['You send the data and the decision you need to make','I clean, explore and model it','You get the report, the charts and the notebook'],
+  img:[['p-pems-metrics.png','Traffic forecasting with Chronos-Bolt: under 10% error up to 75 minutes ahead'],['p-recsys.jpg','A multi-modal recommender fusing image, text and behaviour data']]},
+ {t:'Shipping it properly',ic:'rocket',p:'Your model packaged as an API, in containers, on a cloud server with monitoring, plus a short handover so your team can run it without me.',tools:'Docker, Kubernetes, Prometheus, Grafana, Azure, AWS, Huawei Cloud.',
+  get:['Your model behind a secure API (HTTPS, keys, rate limits)','Docker setup that runs the same everywhere','Live monitoring dashboards','A handover doc and a call'],
+  how:['I review what you have and where it should run','I containerise, deploy and add monitoring','We do a handover session together'],
+  img:[['p-grafana.jpg','Live Grafana monitoring for my 7-container AI tutor on Huawei Cloud']]}
+];
+const icons={chat:'<path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-4 3v-3H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M8 10h8M8 13h5"/>',agent:'<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16h5"/><circle cx="12" cy="3.5" r="1"/>',eye:'<path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7.5" y="8" width="9" height="8" rx="1.5"/>',chip:'<rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/>',chart:'<path d="M4 20V4M4 20h16"/><path d="M7 15l4-5 3 3 5-6"/>',rocket:'<path d="M12 15l-3-3c1-4 4-8 10-9-1 6-5 9-9 10z"/><path d="M9 12H5l2-4h4M12 15v4l4-2v-4"/><path d="M6 18c-1 1-1 3-1 3s2 0 3-1"/>'};
+const G='https://github.com/AsserAlmasry/';
+const pj=[
+ ['A+','graduation project grade','Smart Cow Farm','A veterinary assistant for dairy farms. It identifies each cow with YOLO and a ViT, spots clinical signs with MaxViT, forecasts vital signs, and an LLM agent tied to a Neo4j medical knowledge graph writes dose-aware reports.','Python, FastAPI, React, Neo4j, ChromaDB, Llama 3.3 70B, Docker',G+'AIE494_Veterinary-AI-Agent-with-IDSS-with-Knowledge-Graph','p-cowfarm-multi.jpg','Dairy barn camera frame from the MMCOWS dataset with ten cows detected and labelled by ID in different colours'],
+ ['0.949','mAP@0.5 on SAR-AIRcraft-1.0','Swin-YOLO','Finds 7 types of aircraft in noisy radar images. A Swin Transformer backbone feeding YOLOv12 heads beat YOLOv11m, YOLOv12m and RF-DETR on the benchmark. Published at IEEE.','PyTorch, Swin Transformer, YOLOv12, timm, Streamlit',G+'Swin-YOLO-SAR-Aircraft-Detection-AML-Project','p-swinyolo.jpg','Noisy radar image of parked aircraft next to the same scene with Swin-YOLO detection boxes'],
+ ['5,000+','drugs in the knowledge graph','MedAI Insight','Reads chest X-rays with YOLOv12 and lab reports with OCR, then reasons over a drug knowledge graph with two LLMs to write a clinical summary.','YOLOv12, EasyOCR, OpenCV, Neo4j, Llama 3.3, Gemini 2.5, React',G+'Medical-Diagnostic-System-X-Ray_Lab-Report_MedAdvisor_IDSS_Project','p-medai.jpg','MedAI Insight architecture: YOLO12 perception, EasyOCR extraction, expert rules, Neo4j knowledge graph and Llama 3.3 reasoning layers','fit'],
+ ['7','Docker containers on Huawei Cloud','AI English tutor','A Llama 3.3 70B tutor with five tools for grammar, vocabulary, translation, quizzes and conversation, grounded in 1,781 documents. It runs on Huawei Cloud behind HTTPS with auth, rate limits and Grafana dashboards.','FastAPI, Next.js, LangChain, ChromaDB, Docker, Kubernetes',G+'Lang_Learning_Agent_CC_Project','p-tutor.jpg','AI Language Agent tutor chat with tool buttons for grammar, vocabulary, translation and quizzes'],
+ ['Cited','every answer has a source','Contract Q&A assistant','Ask a question about a contract and it answers from the clauses, quoting where it found them. Most of the work went into chunking, embeddings and reranking.','Python, LangChain, RAG, vector databases',G+'ITI-Smart-Contract-Q-A-Assistant-AI-Agent-with-RAG-LLMs','p-contract.png','Architecture of the contract Q&A assistant: ingestion, vector store, retriever, LangChain pipeline with guardrails and Gradio chat','fit'],
+ ['96.3%','accuracy on 62K+ interactions','Product recommender','Mixes image, text, category and behaviour signals. A cascade of five strategies cut latency by 42% and improved cold-start error by 45%.','PyTorch, ResNet50, TF-IDF, hybrid recommenders',G+'AIE425_FinalProject_Group-23-','p-recsys.jpg','Architecture of the multi-modal recommender: image, text, category and price embeddings fused into hybrid filtering','fit'],
+ ['8.66%','forecast error 25 minutes ahead','Traffic forecasting with Chronos','Fine-tuned Amazon\'s 205M-parameter Chronos-Bolt model on 115M rows of Los Angeles freeway sensor data. Error stays under 10% up to 75 minutes ahead, and a congestion classifier reaches 86% accuracy.','Python, Chronos-Bolt, PyTorch, Parquet, pandas',G+'PeMS-D7-Traffic-Volume-Forecasting-Chronos-Bolt-AMDA','p-pems-metrics.png','PeMS results: MAPE and accuracy figures, congestion confusion matrix, actual versus predicted traffic charts and MAE and RMSE bars','fit']
+];
+const rows=[
+ ['Jul 2026 – now','AI & Computer Vision Engineer','VALORIZEN Research & Innovation Centre, Cairo','Agent workflows and recommendations for a date-palm AI platform, a B2B waste marketplace that matches buyers and sellers and parses RFQs, livestock health models on NVIDIA Jetson, and a vet triage pipeline with explainable AI.'],
+ ['Dec 2025 – now','AI Research Collaborator','InfoLab, Sungkyunkwan University, South Korea (remote)','Vision Transformers and hybrid detectors for healthcare and agriculture. I co-author papers here on reliable, explainable computer vision.'],
+ ['Oct 2025 – now','Research Collaborator','Réseau SDG Innovation Network, Canada (remote)','One of 12 students modelling hospital patient flow with digital twins, alongside professors from Polytechnique Montréal and UQAM.'],
+ ['Jun – Aug 2026','Backend AI Engineer Intern','FlyRank AI, USA (remote)','Backend AI services and a reviewed capstone.'],
+ ['May – Jun 2026','Research / ML Engineer Intern','Pulse, USA (remote)','Built PulsePredict, a demand forecasting engine (XGBoost, LSTM, ARIMA) with confidence intervals, released in the public PulseOpen SDK.'],
+ ['Jul – Aug 2025','AI Engineer','Information and Decision Support Center, Egyptian Cabinet','NLP pipelines for automated rumor detection, a project sponsored by the Prime Minister\'s office.'],
+ ['Jan – Mar 2025','AI Engineer Intern','Singularity, UK (remote)','LLM agents with custom knowledge bases and embeddings.'],
+ ['Apr – Jul 2024','Data Science Specialist','ITIDA, New Administrative Capital','Data analysis for Egypt\'s IT sector programmes and data work for Freelancer.eg.'],
+ ['Apr – May 2024','Audio & Video ML Intern','sync. labs, San Francisco (remote)','Infrastructure for multilingual lip-sync in generative video.'],
+ ['Oct 2023 – Jan 2024','AI Scientist Intern','TachyHealth, Dubai (remote)','Clinical and healthcare data analysis.']
+];
+const X='https://ieeexplore.ieee.org/';
+const pubs=[
+ ['Published','ViT-Radar: Explainable MaxViT Framework for Robust Human Activity Recognition in Smart Home Environments','ITC-Egypt 2026 · corresponding author',X+'document/11765962'],
+ ['Published','Swin-YOLO: Hybrid Deep Learning Model for Enhanced SAR Aircraft Detection','ICEENG IICC 2026 · co-author',X+'search/searchresult.jsp?queryText=Swin-YOLO+SAR+Aircraft'],
+ ['Published','ASDVIT: Advancing Autism Spectrum Disorder Classification Through Robust Vision Transformers','IMCOM 2026, Hanoi · corresponding author',X+'search/searchresult.jsp?queryText=ASDVIT'],
+ ['Published','Towards Reliable and Interpretable Wheat Disease Diagnosis: Unified Framework Incorporating Vision Transformer and Advanced Object Detection','IMCOM 2026, Hanoi · co-author',X+'search/searchresult.jsp?queryText=Reliable+Interpretable+Wheat+Disease+Diagnosis'],
+ ['Published','YOLOv11m-Seg: Real-Time Semantic Segmentation of Instruments and Anatomy in Laparoscopic Cholecystectomy','CAISAIS 2025 · co-author',X+'search/searchresult.jsp?queryText=YOLOv11m-Seg+Laparoscopic'],
+ ['Published','YOLOv12DETRADY: A Transformer-Enhanced Hybrid Detector for Thoracic Disease Localization in Chest X-rays','CAISAIS 2025 · co-author',X+'search/searchresult.jsp?queryText=YOLOv12DETRADY'],
+ ['Accepted','YSV-Net: Hybrid CNN-Transformer with Radar Signature Enhancement for SAR Military Vehicle Recognition','CAISAIS 2026, Ajman · co-author',''],
+ ['Accepted','Enhanced YOLOv12 for Multi-Class Human Bone Fracture Detection: A Comparative Evaluation with Transformer-Based Object Detection','CAISAIS 2026, Ajman · co-author',''],
+ ['In review','A Multi-Model Cow Identification Subsystem for Dairy Cattle: EVA-YOLO Against CNN, Transformer-Hybrid and DETR Baselines on MMCOWS','Journal manuscript · corresponding author',''],
+ ['In review','Max-YOLO: Hybrid EfficientNetV2-MaxViT Framework for Robust SAR Ship Detection','Springer Nature · co-author','']
+];
+const certs=[
+ ['Microsoft Azure AI Apps and Agents Developer Associate','AI-103','Sep 2026',90,'900/1000','Microsoft','MS','linear-gradient(135deg,#0067b8,#00a4ef)','https://learn.microsoft.com/en-gb/users/assermohamed-4773/credentials/d8ed756475b5b158'],
+ ['Huawei Cloud Developer Associate','HCCDA-AI','Mar 2026',86,'86/100','Huawei','HW','linear-gradient(135deg,#c7000b,#ff5a4e)','https://edu.huaweicloud.com/intl/en-us/certification/verify'],
+ ['Huawei Cloud Developer Associate','HCCDA-Tech Essentials · 50/50 on the lab','May 2026',89,'89/100','Huawei','HW','linear-gradient(135deg,#c7000b,#ff8c00)','https://edu.huaweicloud.com/intl/en-us/certification/verify'],
+ ['Agentic AI Certified Foundations Associate','Oracle 1Z0-1157-26','Oct 2026',null,'','Oracle','OR','linear-gradient(135deg,#c74634,#f0a33a)','https://catalog-education.oracle.com/ords/certview/sharebadge?id=f6717ce05c50e96cf5a411870e61950465c3485adb041b468c3aa1cd46e99995'],
+ ['OCI 2025 Certified AI Foundations Associate','Oracle Cloud Infrastructure','Aug 2025',null,'','Oracle','OR','linear-gradient(135deg,#a8332a,#e86e3a)','https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=A1EAA0D46B4AE4FEE1070C6F292063B7EB75235F555DDEAB041B2266EA65207D'],
+ ['Building LLM Applications with Prompt Engineering','NVIDIA certificate of competency','Sep 2025',null,'','NVIDIA','NV','linear-gradient(135deg,#4f8a00,#76b900)','https://learn.nvidia.com/certificates?id=5tftmjCvSLincUfT-71DHA'],
+ ['Introduction to Red Hat OpenShift AI','AI262F','Oct 2026',null,'','Red Hat','RH','linear-gradient(135deg,#b00000,#ee0000)','https://www.credly.com/badges/ad5ce789-52ec-415c-9b09-712779fbf8cd/public_url'],
+ ['Huawei ICT Competition 2025–2026','Cloud AI track · Platinum medal, top 12 in Egypt','Apr 2026',null,'','Award','ICT','linear-gradient(135deg,#d48806,#ffcd38)',''],
+ ['GCI World, University of Tokyo','Ranked #1 on the ML assignment leaderboard','Aug 2026',null,'','Award','#1','linear-gradient(135deg,#5b2ea6,#c239b3)','']
+];
+
+
+const gr=[['linear-gradient(135deg,#0067b8,#00a4ef)','#00a4ef'],['linear-gradient(135deg,#d83b01,#ffb900)','#ff8c00'],['linear-gradient(135deg,#107c10,#7fba00)','#7fba00'],['linear-gradient(135deg,#5b2ea6,#c239b3)','#c239b3']];
+
+/* render */
+$('#tr').innerHTML=[...tools,...tools].map(t=>`<span>${e(t)}</span>`).join('');
+$('#svc').innerHTML=svc.map((v,i)=>`<button class="sv" type="button" data-i="${i}" style="--gr:${gr[i%4][0]};--sc:${gr[i%4][1]}" aria-haspopup="dialog"><span class="glow" aria-hidden="true"></span><span class="orb" aria-hidden="true"><svg viewBox="0 0 24 24">${icons[v.ic]}</svg></span><h3>${e(v.t)}</h3><p>${e(v.p)}</p><small>${e(v.tools)}</small><span class="more">See details and examples <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>`).join('');
+const dlg=$('#sdlg');let lastBtn=null;
+const openSvc=i=>{const v=svc[i],c=gr[i%4];dlg.style.setProperty('--gr',c[0]);dlg.style.setProperty('--sc',c[1]);
+ $('#sdc').innerHTML=`<div class="dh"><span class="orb" aria-hidden="true"><svg viewBox="0 0 24 24">${icons[v.ic]}</svg></span><h3 id="sdt">${e(v.t)}</h3></div><p class="lead">${e(v.p)}</p><div class="gal">${v.img.map(m=>`<figure><img src="${e(m[0])}" alt="${e(m[1])}" decoding="async"><figcaption>${e(m[1])}</figcaption></figure>`).join('')}</div><div class="cols"><div><h4>What you get</h4><ul>${v.get.map(x=>`<li>${e(x)}</li>`).join('')}</ul></div><div><h4>How it works</h4><ol>${v.how.map(x=>`<li>${e(x)}</li>`).join('')}</ol></div></div><p class="tl">${e(v.tools)}</p><div class="cta"><a class="btn" href="#contact" data-close>Discuss this project</a><a class="btn o" href="#work" data-close>See all projects</a></div>`;
+ dlg.showModal();window.__lenis&&window.__lenis.stop();
+ if(window.gsap&&!reduce)gsap.fromTo('#sdc>*',{y:18,autoAlpha:0},{y:0,autoAlpha:1,duration:.45,stagger:.05,ease:'power2.out'})};
+$$('.sv').forEach(b=>b.addEventListener('click',()=>{lastBtn=b;openSvc(+b.dataset.i)}));
+const closeDlg=()=>{dlg.close()};
+dlg.addEventListener('close',()=>{window.__lenis&&window.__lenis.start();lastBtn&&lastBtn.focus()});
+dlg.addEventListener('click',ev=>{if(ev.target===dlg)closeDlg();const a=ev.target.closest('[data-close]');if(a){closeDlg()}});
+$('#sdx').addEventListener('click',closeDlg);
+$('#hz').innerHTML=pj.map((p,i)=>`<article class="pj" style="--gc:${gr[i%4][0]};--c:${gr[i%4][1]}">${p[6]?`<div class="shot${p[8]?' fit':''}"><img src="${e(p[6])}" alt="${e(p[7])}" decoding="async"${p[6]==='p-swinyolo.jpg'?' style="object-position:center"':''}></div>`:''}<div class="in"><div class="big">${e(p[0])}</div><div class="bl">${e(p[1])}</div><h3>${e(p[2])}</h3><p>${e(p[3])}</p><div class="st">${e(p[4])}</div><a class="btn o code" href="${e(p[5])}">View the code<span style="position:absolute;left:-9999px"> for ${e(p[2])}</span></a></div></article>`).join('');
+const bd=['VR','SK','SDG','FR','PU','ID','SG','IT','SL','TH'];
+const pal=[['linear-gradient(135deg,#0067b8,#00a4ef)','#00a4ef','#0067b8'],['linear-gradient(135deg,#5b2ea6,#c239b3)','#c239b3','#8a3fc0'],['linear-gradient(135deg,#107c10,#7fba00)','#7fba00','#2e8a00'],['linear-gradient(135deg,#d83b01,#ffb900)','#ff8c00','#c25000']];
+$('#rows').innerHTML='<span class="prog" aria-hidden="true"></span>'+rows.map((r,i)=>{const c=pal[i%4];return `<div class="r" style="--g:${c[0]};--c:${c[1]};--c2:${c[2]}"><span class="dot" aria-hidden="true"></span><div class="bdg" aria-hidden="true">${bd[i]||''}</div><div><div class="hd"><h3>${e(r[1])}</h3>${/now/.test(r[0])?'<span class="now">Current</span>':''}<span class="d">${e(r[0])}</span></div><div class="o">${e(r[2])}</div><p>${e(r[3])}</p></div></div>`}).join('');
+$('#pubs').innerHTML=pubs.map(p=>`<div class="pb"><span class="s${p[0]==='Accepted'?' a':p[0]==='In review'?' u':''}">${e(p[0])}</span><h3>${e(p[1])}</h3><small>${e(p[2])}</small>${p[3]?`<a href="${e(p[3])}">Read on IEEE Xplore</a>`:''}</div>`).join('');
+$('#certlist').innerHTML=certs.map((c,i)=>`<article class="ce${i===0?' feat':''}" style="--g:${c[7]}"><div class="chead"><span class="logo" aria-hidden="true">${e(c[6])}</span><span class="iss">${e(c[5])}</span>${c[3]?`<svg class="ring" viewBox="0 0 44 44" role="img" aria-label="Score ${e(c[4])}"><circle cx="22" cy="22" r="18" class="bg"/><circle cx="22" cy="22" r="18" class="fg" data-p="${c[3]}"/><text x="22" y="26" text-anchor="middle">${c[3]}%</text></svg>`:''}</div><h3>${e(c[0])}</h3><p>${e(c[1])}</p><div class="ft"><span>${e(c[2])}${c[4]?' · '+e(c[4]):''}</span>${c[8]?`<a href="${e(c[8])}">Verify<span style="position:absolute;left:-9999px"> ${e(c[0])}</span> →</a>`:''}</div></article>`).join('');
+
+const fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Cairo',hour:'2-digit',minute:'2-digit'});
+const tickClock=()=>{$('#clk').textContent=fmt.format(new Date())};tickClock();setInterval(tickClock,15000);
+$('#cp').addEventListener('click',async ev=>{const b=ev.currentTarget;try{await navigator.clipboard.writeText('aseralmasry429@gmail.com');b.textContent='Copied'}catch(err){b.textContent='Select and copy the address'}setTimeout(()=>b.textContent='Copy email',2200)});
+$$('.sv').forEach(c=>c.addEventListener('pointermove',ev=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(ev.clientX-r.left)+'px');c.style.setProperty('--my',(ev.clientY-r.top)+'px')}));
+$$('.pj').forEach(c=>c.addEventListener('pointermove',ev=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(ev.clientX-r.left)+'px');c.style.setProperty('--my',(ev.clientY-r.top)+'px')}));
+
+const roles=['RAG chatbots','AI agents','computer vision','edge AI','LLM apps'];
+const scr=$('#scr'),glyph='abcdefghijklmnopqrstuvwxyz';
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let ri=0;
+if(!reduce)setInterval(()=>{ri=(ri+1)%roles.length;const to=roles[ri];let f=0;const id=setInterval(()=>{f++;scr.textContent=to.split('').map((ch,i)=>i<f/2||ch===' '?ch:glyph[Math.random()*glyph.length|0]).join('');if(f/2>=to.length){clearInterval(id);scr.textContent=to}},38)},2600);
+
+if(reduce||!window.gsap)$$('.ce .fg').forEach(c=>c.style.setProperty('--p',c.dataset.p/100));
+$$('.hero h1 .ln').forEach(l=>{l.innerHTML=[...l.textContent].map(c=>`<span class="ch">${e(c)}</span>`).join('')});
+
+if(window.gsap&&window.ScrollTrigger){
+ gsap.registerPlugin(ScrollTrigger);
+ if(window.Lenis&&!reduce){const lenis=new Lenis({lerp:.1,anchors:{offset:-84}});window.__lenis=lenis;lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
+ const mm=gsap.matchMedia();
+ mm.add({ok:'(prefers-reduced-motion: no-preference)',wide:'(min-width: 900px)'},ctx=>{
+  const {ok,wide}=ctx.conditions;
+  if(!ok)return;
+  gsap.timeline({defaults:{ease:'power4.out'}})
+   .from('.hero .waves .wv',{yPercent:12,autoAlpha:0,duration:1.6,stagger:.12,ease:'power3.out'})
+   .from('.hero .glass',{y:40,autoAlpha:0,duration:1.1},0.2)
+   .from('.hero h1 .ch',{yPercent:110,duration:1,stagger:.03},0.45)
+   .from('.role,.lede,.doing,.cta .btn,.status',{y:18,autoAlpha:0,duration:.7,stagger:.07},0.7)
+   .from('.pic .frame',{scale:.94,autoAlpha:0,duration:1},0.5)
+   .from('.pic .lbl',{x:-24,autoAlpha:0,duration:.6},1.1)
+   .from('.nums .n',{y:40,autoAlpha:0,duration:.8,stagger:.08},0.9);
+  /* slow drifting ribbons, paused off-screen */
+  if(wide){const drift=gsap.timeline({repeat:-1,yoyo:true,defaults:{ease:'sine.inOut',duration:7}});
+  $$('.hero .wv').forEach((g,i)=>drift.to(g,{x:+g.dataset.d*36,y:-g.dataset.d*14,rotation:+g.dataset.d*.6,transformOrigin:'50% 50%'},i*.4));
+  ScrollTrigger.create({trigger:'.hero',start:'top bottom',end:'bottom top',onToggle:s=>s.isActive?drift.play():drift.pause()});}
+  gsap.to('.hero .waves',{yPercent:8,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.wv2',{x:-60,duration:9,ease:'sine.inOut',repeat:-1,yoyo:true});
+  const loop=gsap.to('#tr',{xPercent:-50,duration:40,ease:'none',repeat:-1});
+  const boost=gsap.quickTo(loop,'timeScale',{duration:.6,ease:'power2.out'});let rest;
+  ScrollTrigger.create({start:0,end:'max',onUpdate:s=>{boost(1+Math.abs(gsap.utils.clamp(-6,6,s.getVelocity()/300)));clearTimeout(rest);rest=setTimeout(()=>boost(1),160)}});
+  $$('.cnt').forEach(el=>{const to=+el.dataset.to,dp=+(el.dataset.dp||0),suf=el.dataset.suf||'',o={v:0};
+   gsap.to(o,{v:to,duration:1.6,ease:'power2.out',delay:1,scrollTrigger:{trigger:el,start:'top 95%',once:true},onUpdate:()=>{el.textContent=o.v.toFixed(dp)+suf},onComplete:()=>{el.textContent=to.toFixed(dp)+suf}})});
+  $$('.ce .fg').forEach(c=>{const o={v:0};gsap.to(o,{v:c.dataset.p/100,duration:1.6,ease:'power3.out',scrollTrigger:{trigger:c,start:'top 92%',once:true},onUpdate:()=>c.style.setProperty('--p',o.v)})});
+  const rw=$('.rows');gsap.fromTo(rw,{'--tp':0},{'--tp':1,ease:'none',scrollTrigger:{trigger:rw,start:'top 75%',end:'bottom 70%',scrub:.6}});
+  ScrollTrigger.batch('.r',{start:'top 92%',once:true,onEnter:b=>{gsap.from(b,{x:50,autoAlpha:0,duration:.8,stagger:.1,ease:'power3.out'});gsap.from(b.map(x=>x.querySelector('.dot')),{scale:0,duration:.6,stagger:.1,delay:.2,ease:'back.out(3)'})}});
+  const rowReveal=sel=>{const groups={};$$(sel).forEach(el=>{const k=Math.round(el.getBoundingClientRect().top+scrollY);(groups[k]=groups[k]||[]).push(el)});Object.values(groups).forEach(g=>gsap.from(g,{autoAlpha:0,y:24,duration:.55,ease:'power2.out',clearProps:'transform,opacity,visibility',scrollTrigger:{trigger:g[0],start:'top 96%',once:true}}))};
+  rowReveal('.sv');rowReveal('.ce');rowReveal('.pb');
+  $$('.sv .orb').forEach((o,i)=>gsap.from(o,{rotation:-90,scale:.4,duration:.8,ease:'back.out(2)',scrollTrigger:{trigger:o,start:'top 96%',once:true}}));
+  $$('section h2').forEach(h=>gsap.from(h,{y:40,duration:.9,ease:'power3.out',scrollTrigger:{trigger:h,start:'top 92%',once:true}}));
+  if(wide){
+   const hz=$('#hz');
+   gsap.to(hz,{x:()=>-(hz.scrollWidth-window.innerWidth),ease:'none',scrollTrigger:{trigger:'#work',start:'top top',end:()=>'+='+(hz.scrollWidth-window.innerWidth),pin:true,scrub:1,invalidateOnRefresh:true}});
+  }
+  $$('.mag').forEach(b=>{const xt=gsap.quickTo(b,'x',{duration:.4,ease:'power3'}),yt=gsap.quickTo(b,'y',{duration:.4,ease:'power3'});
+   b.addEventListener('pointermove',ev=>{const r=b.getBoundingClientRect();xt((ev.clientX-r.left-r.width/2)*.2);yt((ev.clientY-r.top-r.height/2)*.3)});
+   b.addEventListener('pointerleave',()=>{xt(0);yt(0)})});
+  return ()=>{gsap.set('.mag',{x:0,y:0})};
+ });
+ document.fonts&&document.fonts.ready.then(()=>ScrollTrigger.refresh());
+ addEventListener('load',()=>ScrollTrigger.refresh());
+}
+}
+</script>
+</body>
+</html>
