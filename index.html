@@ -446,11 +446,30 @@ dialog.sd[open]{animation:dpop .35s cubic-bezier(.2,.8,.2,1)}
 .pd-th button{width:120px;aspect-ratio:16/9;padding:0;border-radius:10px;overflow:hidden;border:2px solid var(--line);background:#0b0b12;cursor:pointer}
 .pd-th button[aria-pressed="true"]{border-color:var(--sc,#0067b8)}
 .pd-th img{width:100%;height:100%;object-fit:cover;display:block}
+.aw-h{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 24px;margin:56px 0 18px}
+.aw-h h3{font-size:clamp(24px,2.6vw,32px);margin:0}.aw-h p{margin:0;color:var(--mute);max-width:56ch}
+.aws{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.aw{position:relative;display:block;width:100%;padding:0;border:0;text-align:left;font:inherit;color:inherit;background:var(--card);border-radius:22px;overflow:hidden;box-shadow:var(--sh);cursor:pointer;transition:transform .35s,box-shadow .35s}
+.aw:hover,.aw:focus-visible{transform:translateY(-4px);box-shadow:0 18px 44px rgba(20,20,60,.16)}
+.aw:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.aw .ph{position:relative;display:block;aspect-ratio:4/3;background:#0b0b12;overflow:hidden}
+.aw .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.aw:hover .ph img{transform:scale(1.04)}
+.aw .n{position:absolute;right:12px;bottom:12px;background:rgba(10,10,20,.72);color:#fff;font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px}
+.aw .tx{display:block;padding:16px 18px 18px}.aw .ph.fit{background:#fff}.aw .ph.fit img{object-fit:contain;padding:10px}.aw:hover .ph.fit img{transform:none}.aw .tx small{display:block;color:var(--mute);font-size:13px;margin-bottom:4px}
+.aw h4{margin:0 0 6px;font-size:17px;line-height:1.3}.aw p{margin:0;color:var(--mute);font-size:14px}
+.sd .gal.aw-g{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.sd .gal.aw-g img{aspect-ratio:4/3}
+.sd .gal.aw-g a{display:block}
+@media(max-width:960px){.aws{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.aws{grid-template-columns:1fr}}
 </style>
 <section id="certs" class="band has-deco"><svg class="deco d-cert" aria-hidden="true"><use href="#bloom"/></svg><svg class="deco d-cert2" aria-hidden="true"><use href="#rib"/></svg><div class="w">
  <span class="eyebrow">Certificates you can check</span>
  <h2>Verified <span class="grad">credentials</span></h2>
  <div class="certs" id="certlist"></div>
+ <div class="aw-h" id="awards"><h3>Honors &amp; awards</h3><p>Photos from the competitions, conferences and programmes behind each award. Open a card to see the full set.</p></div>
+ <div class="aws" id="aws"></div>
  <div class="bdg-h"><h3>Credly badges</h3><p>Training from AWS, IBM, Cisco, Microsoft, Red Hat and SAS. Each badge opens its verified Credly page.</p></div>
  <div class="bdgs" id="bdgs"></div>
  <p class="bdg-all"><a class="btn o" href="https://www.credly.com/users/aser-almasry/">See all 40 badges on Credly</a></p>
@@ -634,6 +653,14 @@ const certs=[
  ['GCI World, University of Tokyo','Ranked #1 on the ML assignment leaderboard','Aug 2026',null,'','Award','#1','linear-gradient(135deg,#5b2ea6,#c239b3)','']
 ];
 
+const awards=[
+ {t:'Huawei ICT Competition 2025–2026',s:'Huawei · Cloud track',d:'May 2026',p:'Platinum medal and top 12 in Egypt, then qualified for the Northern Africa regional stage.',img:[['e-hw-team.jpg','My team at the competition'],['e-hw-day.jpg','At the Huawei CFC branch'],['e-hw-cert.jpg','Regional stage certificate']]},
+ {t:'AI Ambassadors, Round 6',s:'National Telecommunication Institute (NTI)',d:'Jan 2026',p:'Graduated from the AI Ambassadors programme with the Smart Portfolio project.',img:[['e-nti-grad.jpg','Graduation day at Knowledge City'],['e-nti-amb.jpg','AI Ambassadors certificate'],['e-nti-portfolio.jpg','Smart Portfolio graduation project']]},
+ {t:'ITIDA Gigs, Generative AI track (Round 11)',s:'ITIDA · EYouth',d:'Oct 2025',p:'Finished the freelancing track in generative AI, with offline sessions at Creativa Hub Giza.',img:[['e-gigs-session.jpg','Offline session at Creativa Hub Giza'],['e-gigs-cert.jpg','ITIDA Gigs certificate']]},
+ {t:'GCI World Data Science Program',fit:1,s:'The University of Tokyo · Matsuo-Iwasawa Lab',d:'Aug 2026',p:'Ranked #1 on the machine learning assignment leaderboard.',img:[['e-gci-cert.jpg','Certificate of completion'],['e-gci-board.jpg','Leaderboard, ranked #1'],['e-gci-prog.jpg','GCI World April 2026 programme']]},
+ {t:'Presenter and first author, ITC-Egypt 2026',fit:1,s:'International Telecommunications Conference',d:'Jul 2026',p:'Presented ViT-Radar, an explainable MaxViT framework for human activity recognition.',img:[['e-skku-itc.jpg','ViT-Radar paper card, ITC-Egypt 2026']]},
+ {t:'DIH × UNICEF Mentorship',fit:1,s:'Deloitte Innovation Hub',d:'May 2026',p:'Selected for the Deloitte Innovation Hub and UNICEF mentorship programme.',img:[['e-del-letter.jpg','Acceptance letter']]}
+];
 
 const gr=[['linear-gradient(135deg,#0067b8,#00a4ef)','#00a4ef'],['linear-gradient(135deg,#d83b01,#ffb900)','#ff8c00'],['linear-gradient(135deg,#107c10,#7fba00)','#7fba00'],['linear-gradient(135deg,#5b2ea6,#c239b3)','#c239b3']];
 
@@ -659,6 +686,11 @@ $('#rows').innerHTML='<span class="prog" aria-hidden="true"></span>'+rows.map((r
 const applyF=f=>{$$('#rows .r').forEach(el=>{el.hidden=!(f==='all'||rows[+el.dataset.x][4].k===f)});$$('#xf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f?'true':'false'));window.ScrollTrigger&&setTimeout(()=>ScrollTrigger.refresh(),50)};
 $('#xf').addEventListener('click',ev=>{const b=ev.target.closest('[data-f]');b&&applyF(b.dataset.f)});applyF('work');}
 $('#pubs').innerHTML=pubs.map(p=>`<div class="pb"><span class="s${p[0]==='Accepted'?' a':p[0]==='In review'?' u':''}">${e(p[0])}</span><h3>${e(p[1])}</h3><small>${e(p[2])}</small>${p[3]?`<a href="${e(p[3])}">Read on IEEE Xplore</a>`:''}</div>`).join('');
+$('#aws').innerHTML=awards.map((a,i)=>`<button type="button" class="aw" data-aw="${i}" aria-haspopup="dialog"><span class="ph${a.fit?' fit':''}"><img src="${e(a.img[0][0])}" alt="${e(a.img[0][1])}" loading="lazy" decoding="async">${a.img.length>1?`<span class="n">${a.img.length} photos</span>`:''}</span><span class="tx"><small>${e(a.s)} · ${e(a.d)}</small><h4>${e(a.t)}</h4><p>${e(a.p)}</p></span></button>`).join('');
+$$('.aw').forEach(b=>b.addEventListener('click',()=>{lastBtn=b;const a=awards[+b.dataset.aw];dlg.style.setProperty('--gr','linear-gradient(135deg,#d48806,#ffcd38)');dlg.style.setProperty('--sc','#d48806');
+ $('#sdc').innerHTML=`<div class="dh"><h3 id="sdt">${e(a.t)}</h3></div><p class="lead">${e(a.s)} · ${e(a.d)}. ${e(a.p)}</p><div class="gal aw-g">${a.img.map(m=>`<figure><a href="${e(m[0])}" target="_blank" rel="noopener" aria-label="Open full size: ${e(m[1])}"><img src="${e(m[0])}" alt="${e(m[1])}" decoding="async"></a><figcaption>${e(m[1])}</figcaption></figure>`).join('')}</div><div class="cta"><a class="btn o" href="#certs" data-close>Back to awards</a></div>`;
+ dlg.showModal();window.__lenis&&window.__lenis.stop();
+ if(window.gsap&&!reduce)gsap.fromTo('#sdc>*',{y:18,autoAlpha:0},{y:0,autoAlpha:1,duration:.45,stagger:.05,ease:'power2.out'})}));
 $('#certlist').innerHTML=certs.map((c,i)=>`<article class="ce${i===0?' feat':''}" style="--g:${c[7]}"><div class="chead"><span class="logo" aria-hidden="true">${e(c[6])}</span><span class="iss">${e(c[5])}</span>${c[3]?`<svg class="ring" viewBox="0 0 44 44" role="img" aria-label="Score ${e(c[4])}"><circle cx="22" cy="22" r="18" class="bg"/><circle cx="22" cy="22" r="18" class="fg" data-p="${c[3]}"/><text x="22" y="26" text-anchor="middle">${c[3]}%</text></svg>`:''}</div><h3>${e(c[0])}</h3><p>${e(c[1])}</p><div class="ft"><span>${e(c[2])}${c[4]?' · '+e(c[4]):''}</span>${c[8]?`<a href="${e(c[8])}">Verify<span style="position:absolute;left:-9999px"> ${e(c[0])}</span> →</a>`:''}</div></article>`).join('');
 const badges=[["AI Skills Fest 2026", "Microsoft", "b01.png", "https://www.credly.com/badges/7111a677-dca8-48db-bb2e-157b612bbcc1/public_url"], ["Introduction to Red Hat OpenShift AI", "Red Hat", "b02.png", "https://www.credly.com/badges/971b5879-0a39-4965-aa3c-be930a9dbff8/public_url"], ["Machine Learning Foundations", "AWS Academy", "b03.png", "https://www.credly.com/badges/bf906d5d-181b-44f9-aa17-eadc73a39e07/public_url"], ["Generative AI Foundations", "AWS Academy", "b04.png", "https://www.credly.com/badges/23c670d8-b904-4625-903d-2b63c177cded/public_url"], ["Machine Learning for NLP", "AWS Academy", "b05.png", "https://www.credly.com/badges/d3fc70ef-1272-46ec-a0ea-48794b6d0d36/public_url"], ["Data Engineering", "AWS Academy", "b06.png", "https://www.credly.com/badges/9f3e0f1b-e3c8-4859-aae3-471829b8a6d1/public_url"], ["Artificial Intelligence Fundamentals", "IBM SkillsBuild", "b07.png", "https://www.credly.com/badges/22b6119d-49f9-41a6-81cd-225dd96d298c/public_url"], ["Machine Learning for Data Science Projects", "IBM SkillsBuild", "b08.png", "https://www.credly.com/badges/87f42060-a589-47f1-8f8e-f3f7a54f7cbb/public_url"], ["Building AI Solutions Using Advanced Algorithms", "IBM SkillsBuild", "b09.png", "https://www.credly.com/badges/672b27de-69c8-4d84-8ab7-2cb251143a15/public_url"], ["Generative AI in Action", "IBM SkillsBuild", "b10.png", "https://www.credly.com/badges/839b9e0e-0834-4680-83f3-00b0b27fbc1b/public_url"], ["Enterprise Data Science in Practice", "IBM SkillsBuild", "b11.png", "https://www.credly.com/badges/c8540028-ac0d-41d2-b726-0333717f93b8/public_url"], ["Data Science Essentials with Python", "Cisco", "b12.png", "https://www.credly.com/badges/d6d878f3-a3ca-465b-940f-f947a4236f8a/public_url"], ["Introduction to Data Science", "Cisco", "b13.png", "https://www.credly.com/badges/5b820968-5881-400d-b0e2-3041b70533b8/public_url"], ["Introduction to Modern AI", "Cisco", "b14.png", "https://www.credly.com/badges/cf50bc51-fc32-4608-bcb2-8a558d79a54e/public_url"], ["Python Essentials 2", "Cisco", "b15.png", "https://www.credly.com/badges/25ea1888-7bac-4f09-8f9d-cf6075354af1/public_url"], ["Responsible Innovation and Trustworthy AI", "SAS", "b16.png", "https://www.credly.com/badges/407f00dc-7e35-4376-8957-50fe04da64e1/public_url"]];
 const bhue={"Microsoft": "#00a4ef", "Red Hat": "#ee0000", "AWS Academy": "#ff9900", "IBM SkillsBuild": "#0f62fe", "Cisco": "#049fd9", "SAS": "#0766d1"};
