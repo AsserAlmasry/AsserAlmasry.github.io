@@ -9,7 +9,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.27/dist/lenis.css">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f7f7fb,#11111c);--card:light-dark(#ffffff,#1c1c2b);--ink:light-dark(#1a1a2e,#f2f2f8);--mute:light-dark(#5a5a72,#a9a9c2);--line:light-dark(#e6e6f0,#2c2c40);--glass:light-dark(rgba(255,255,255,.72),rgba(28,28,43,.72));--blue:light-dark(#0067b8,#4cc2ff);--btn:#0067b8;--g1:linear-gradient(90deg,#5b2ea6,#c239b3);--sh:0 1px 2px rgba(20,20,60,.06),0 12px 36px rgba(20,20,60,.08)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -36,7 +35,7 @@ a{color:var(--blue)}img{max-width:100%;display:block}
 
 <style>
 .top{position:fixed;inset:12px 0 auto;z-index:10;pointer-events:none}
-.top .bar{max-width:1240px;margin:0 auto;width:calc(100% - 2*max(4vw,16px));display:flex;align-items:center;gap:22px;min-height:56px;padding:0 10px 0 20px;border-radius:999px;background:var(--glass);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);border:1px solid light-dark(rgba(255,255,255,.9),rgba(255,255,255,.08));box-shadow:var(--sh);pointer-events:auto;font-size:15px}
+.top .bar{max-width:1240px;margin:0 auto;width:calc(100% - 2*max(4vw,16px));display:flex;align-items:center;gap:22px;min-height:56px;padding:0 10px 0 20px;border-radius:999px;background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid light-dark(rgba(255,255,255,.9),rgba(255,255,255,.08));box-shadow:var(--sh);pointer-events:auto;font-size:15px}
 .top .me{font-weight:600;text-decoration:none;color:var(--ink);margin-right:auto;font-size:17px}
 .top nav{display:flex;gap:4px}
 .top nav a{color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:999px}.top nav a:hover{background:light-dark(#efeff7,#2a2a3e)}
@@ -70,7 +69,7 @@ a{color:var(--blue)}img{max-width:100%;display:block}
 .waves{position:absolute;inset:0;width:100%;height:100%}
 .waves g{will-change:transform}
 :root[data-theme=dark] .hero .waves{opacity:.55}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .hero .waves{opacity:.55}}
-.glass{position:relative;background:var(--glass);backdrop-filter:blur(26px) saturate(160%);-webkit-backdrop-filter:blur(26px) saturate(160%);border:1px solid light-dark(rgba(255,255,255,.95),rgba(255,255,255,.1));border-radius:32px;box-shadow:0 24px 70px rgba(40,30,90,.18)}
+.glass{position:relative;background:var(--glass);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid light-dark(rgba(255,255,255,.95),rgba(255,255,255,.1));border-radius:32px;box-shadow:0 24px 70px rgba(40,30,90,.18)}
 .hero .glass{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding:clamp(24px,4vw,56px);align-items:center}
 .status{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:500;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 10px;margin-bottom:22px}
 .status i{width:9px;height:9px;border-radius:50%;background:#13a10e;box-shadow:0 0 0 4px #13a10e2e}
@@ -114,7 +113,7 @@ a{color:var(--blue)}img{max-width:100%;display:block}
     <p class="doing">Based in Cairo. Right now I'm working on <span id="scr">RAG chatbots</span>.</p>
     <div class="cta"><a class="btn mag" href="#contact">Start a project</a><a class="btn o mag" href="#work">See my work</a></div>
    </div>
-   <div class="pic"><div class="frame"><img src="asser.jpg" alt="Portrait of Asser Almasry smiling, in a black shirt"></div><div class="lbl"><b class="grad">900/1000</b>Microsoft Azure AI Apps &amp; Agents exam (AI-103)</div></div>
+   <div class="pic"><div class="frame"><img src="asser.jpg" fetchpriority="high" decoding="async" alt="Portrait of Asser Almasry smiling, in a black shirt"></div><div class="lbl"><b class="grad">900/1000</b>Microsoft Azure AI Apps &amp; Agents exam (AI-103)</div></div>
   </div>
  </div>
 </section>
@@ -226,8 +225,8 @@ a{color:var(--blue)}img{max-width:100%;display:block}
 .sv .more{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;color:var(--blue)}
 .sv .more svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;transition:transform .3s}
 .sv:hover .more svg{transform:translateX(5px)}
-.blobs{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
-.blobs i{position:absolute;width:44vw;height:44vw;max-width:620px;max-height:620px;border-radius:50%;opacity:.5;animation:fl 18s ease-in-out infinite alternate}
+.blobs{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden;contain:strict}
+.blobs i{position:absolute;width:44vw;height:44vw;max-width:620px;max-height:620px;border-radius:50%;opacity:.5;}
 .blobs i:nth-child(1){background:radial-gradient(circle,#00a4ef55,transparent 65%);left:-12%;top:10%}
 .blobs i:nth-child(2){background:radial-gradient(circle,#c239b345,transparent 65%);right:-10%;top:30%;animation-duration:22s}
 .blobs i:nth-child(3){background:radial-gradient(circle,#ffb90045,transparent 65%);left:35%;bottom:-25%;animation-duration:26s}
@@ -257,6 +256,7 @@ dialog.sd[open]{animation:dpop .35s cubic-bezier(.2,.8,.2,1)}
 .sd .tl{font-size:13.5px;color:var(--mute);margin:20px 0}
 .sd .cta{display:flex;flex-wrap:wrap;gap:10px}
 @media(max-width:640px){.sd .cols{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <section id="services" class="band has-deco"><div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div><svg class="deco d-svc" aria-hidden="true"><use href="#rib"/></svg><svg class="deco d-svc2" aria-hidden="true"><use href="#bloom"/></svg><div class="w">
  <span class="eyebrow">What I can do for you</span>
@@ -531,7 +531,7 @@ dialog.cmd[open]{animation:dpop .25s ease-out}
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js"></script>
+
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -669,7 +669,7 @@ $('#tr').innerHTML=[...tools,...tools].map(t=>`<span>${e(t)}</span>`).join('');
 $('#svc').innerHTML=svc.map((v,i)=>`<button class="sv" type="button" data-i="${i}" style="--gr:${gr[i%4][0]};--sc:${gr[i%4][1]}" aria-haspopup="dialog"><span class="glow" aria-hidden="true"></span><span class="orb" aria-hidden="true"><svg viewBox="0 0 24 24">${icons[v.ic]}</svg></span><h3>${e(v.t)}</h3><p>${e(v.p)}</p><small>${e(v.tools)}</small><span class="more">See details and examples <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>`).join('');
 const dlg=$('#sdlg');let lastBtn=null;
 const openSvc=i=>{const v=svc[i],c=gr[i%4];dlg.style.setProperty('--gr',c[0]);dlg.style.setProperty('--sc',c[1]);
- $('#sdc').innerHTML=`<div class="dh"><span class="orb" aria-hidden="true"><svg viewBox="0 0 24 24">${icons[v.ic]}</svg></span><h3 id="sdt">${e(v.t)}</h3></div><p class="lead">${e(v.p)}</p><div class="gal">${v.img.map(m=>`<figure><img src="${e(m[0])}" alt="${e(m[1])}" decoding="async"><figcaption>${e(m[1])}</figcaption></figure>`).join('')}</div><div class="cols"><div><h4>What you get</h4><ul>${v.get.map(x=>`<li>${e(x)}</li>`).join('')}</ul></div><div><h4>How it works</h4><ol>${v.how.map(x=>`<li>${e(x)}</li>`).join('')}</ol></div></div><p class="tl">${e(v.tools)}</p><div class="cta"><a class="btn" href="#contact" data-close>Discuss this project</a><a class="btn o" href="#work" data-close>See all projects</a></div>`;
+ $('#sdc').innerHTML=`<div class="dh"><span class="orb" aria-hidden="true"><svg viewBox="0 0 24 24">${icons[v.ic]}</svg></span><h3 id="sdt">${e(v.t)}</h3></div><p class="lead">${e(v.p)}</p><div class="gal">${v.img.map(m=>`<figure><img loading="lazy" decoding="async" src="${e(m[0])}" alt="${e(m[1])}" decoding="async"><figcaption>${e(m[1])}</figcaption></figure>`).join('')}</div><div class="cols"><div><h4>What you get</h4><ul>${v.get.map(x=>`<li>${e(x)}</li>`).join('')}</ul></div><div><h4>How it works</h4><ol>${v.how.map(x=>`<li>${e(x)}</li>`).join('')}</ol></div></div><p class="tl">${e(v.tools)}</p><div class="cta"><a class="btn" href="#contact" data-close>Discuss this project</a><a class="btn o" href="#work" data-close>See all projects</a></div>`;
  dlg.showModal();window.__lenis&&window.__lenis.stop();
  if(window.gsap&&!reduce)gsap.fromTo('#sdc>*',{y:18,autoAlpha:0},{y:0,autoAlpha:1,duration:.45,stagger:.05,ease:'power2.out'})};
 $$('.sv').forEach(b=>b.addEventListener('click',()=>{lastBtn=b;openSvc(+b.dataset.i)}));
@@ -678,7 +678,8 @@ dlg.addEventListener('close',()=>{window.__lenis&&window.__lenis.start();lastBtn
 dlg.addEventListener('click',ev=>{if(ev.target===dlg)closeDlg();const a=ev.target.closest('[data-close]');if(a){closeDlg()}});
 $('#sdx').addEventListener('click',closeDlg);
 const cat=['cv llm','cv','cv llm','llm','llm','data','data','cv'];
-$('#hz').innerHTML=pj.map((p,i)=>`<article class="pj" data-cat="${cat[i]}" data-i="${i}" style="--gc:${gr[i%4][0]};--c:${gr[i%4][1]}">${p[6]?`<button type="button" class="shot${p[8]?' fit':''}${p[9]?' multi':''}" data-open="${i}" aria-label="Details for ${e(p[2])}"><img src="${e(p[6])}" alt="${e(p[7])}" decoding="async"${p[6]==='p-swinyolo.jpg'?' style="object-position:center"':''}${p[9]?' class="on"':''}>${(p[9]||[]).map(m=>`<img src="${e(m[0])}" alt="${e(m[1])}" decoding="async" loading="lazy">`).join('')}${p[9]?`<span class="dots" aria-hidden="true">${[p[6],...p[9]].map((_,j)=>`<i${j?'':' class="on"'}></i>`).join('')}</span>`:''}</button>`:''}<div class="in"><div class="big">${e(p[0])}</div><div class="bl">${e(p[1])}</div><h3>${e(p[2])}</h3><p>${e(p[3])}</p><div class="st">${e(p[4])}</div><div class="acts"><button class="btn" type="button" data-open="${i}">Details<span style="position:absolute;left:-9999px"> about ${e(p[2])}</span></button><a class="btn o code" href="${e(p[5])}">View the code<span style="position:absolute;left:-9999px"> for ${e(p[2])}</span></a></div></div></article>`).join('');
+const th=x=>'t-'+x.replace(/\.png$/,'.jpg');
+$('#hz').innerHTML=pj.map((p,i)=>`<article class="pj" data-cat="${cat[i]}" data-i="${i}" style="--gc:${gr[i%4][0]};--c:${gr[i%4][1]}">${p[6]?`<button type="button" class="shot${p[8]?' fit':''}${p[9]?' multi':''}" data-open="${i}" aria-label="Details for ${e(p[2])}"><img loading="lazy" decoding="async" src="${e(th(p[6]))}" alt="${e(p[7])}" decoding="async"${p[6]==='p-swinyolo.jpg'?' style="object-position:center"':''}${p[9]?' class="on"':''}>${(p[9]||[]).map(m=>`<img src="${e(th(m[0]))}" alt="${e(m[1])}" decoding="async" loading="lazy">`).join('')}${p[9]?`<span class="dots" aria-hidden="true">${[p[6],...p[9]].map((_,j)=>`<i${j?'':' class="on"'}></i>`).join('')}</span>`:''}</button>`:''}<div class="in"><div class="big">${e(p[0])}</div><div class="bl">${e(p[1])}</div><h3>${e(p[2])}</h3><p>${e(p[3])}</p><div class="st">${e(p[4])}</div><div class="acts"><button class="btn" type="button" data-open="${i}">Details<span style="position:absolute;left:-9999px"> about ${e(p[2])}</span></button><a class="btn o code" href="${e(p[5])}">View the code<span style="position:absolute;left:-9999px"> for ${e(p[2])}</span></a></div></div></article>`).join('');
 const bd=rows.map(r=>r[4].b);
 const pal=[['linear-gradient(135deg,#0067b8,#00a4ef)','#00a4ef','#0067b8'],['linear-gradient(135deg,#5b2ea6,#c239b3)','#c239b3','#8a3fc0'],['linear-gradient(135deg,#107c10,#7fba00)','#7fba00','#2e8a00'],['linear-gradient(135deg,#d83b01,#ffb900)','#ff8c00','#c25000']];
 $('#rows').innerHTML='<span class="prog" aria-hidden="true"></span>'+rows.map((r,i)=>{const c=pal[i%4];return `<div class="r${r[4].img.length?' has':''}" data-x="${i}" style="--g:${c[0]};--c:${c[1]};--c2:${c[2]}"><span class="dot" aria-hidden="true"></span><div class="bdg" aria-hidden="true">${bd[i]||''}</div><div><div class="hd"><h3>${e(r[1])}</h3>${/now/.test(r[0])?'<span class="now">Current</span>':''}<span class="d">${e(r[0])}</span></div><div class="o">${e(r[2])}</div><p>${e(r[3])}</p><button type="button" class="rm" data-x="${i}" aria-haspopup="dialog">${r[4].img.length?'Photos and details':'More details'}<span style="position:absolute;left:-9999px"> about ${e(r[1])} at ${e(r[2])}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>${r[4].img.length?`<span class="rth" aria-hidden="true"><img src="${e(r[4].img[0][0])}" alt="" loading="lazy" decoding="async">${r[4].img.length>1?`<i>+${r[4].img.length-1}</i>`:''}</span>`:''}</div>`}).join('');
@@ -688,7 +689,7 @@ $('#xf').addEventListener('click',ev=>{const b=ev.target.closest('[data-f]');b&&
 $('#pubs').innerHTML=pubs.map(p=>`<div class="pb"><span class="s${p[0]==='Accepted'?' a':p[0]==='In review'?' u':''}">${e(p[0])}</span><h3>${e(p[1])}</h3><small>${e(p[2])}</small>${p[3]?`<a href="${e(p[3])}">Read on IEEE Xplore</a>`:''}</div>`).join('');
 $('#aws').innerHTML=awards.map((a,i)=>`<button type="button" class="aw" data-aw="${i}" aria-haspopup="dialog"><span class="ph${a.fit?' fit':''}"><img src="${e(a.img[0][0])}" alt="${e(a.img[0][1])}" loading="lazy" decoding="async">${a.img.length>1?`<span class="n">${a.img.length} photos</span>`:''}</span><span class="tx"><small>${e(a.s)} · ${e(a.d)}</small><h4>${e(a.t)}</h4><p>${e(a.p)}</p></span></button>`).join('');
 $$('.aw').forEach(b=>b.addEventListener('click',()=>{lastBtn=b;const a=awards[+b.dataset.aw];dlg.style.setProperty('--gr','linear-gradient(135deg,#d48806,#ffcd38)');dlg.style.setProperty('--sc','#d48806');
- $('#sdc').innerHTML=`<div class="dh"><h3 id="sdt">${e(a.t)}</h3></div><p class="lead">${e(a.s)} · ${e(a.d)}. ${e(a.p)}</p><div class="gal aw-g">${a.img.map(m=>`<figure><a href="${e(m[0])}" target="_blank" rel="noopener" aria-label="Open full size: ${e(m[1])}"><img src="${e(m[0])}" alt="${e(m[1])}" decoding="async"></a><figcaption>${e(m[1])}</figcaption></figure>`).join('')}</div><div class="cta"><a class="btn o" href="#certs" data-close>Back to awards</a></div>`;
+ $('#sdc').innerHTML=`<div class="dh"><h3 id="sdt">${e(a.t)}</h3></div><p class="lead">${e(a.s)} · ${e(a.d)}. ${e(a.p)}</p><div class="gal aw-g">${a.img.map(m=>`<figure><a href="${e(m[0])}" target="_blank" rel="noopener" aria-label="Open full size: ${e(m[1])}"><img loading="lazy" decoding="async" src="${e(m[0])}" alt="${e(m[1])}" decoding="async"></a><figcaption>${e(m[1])}</figcaption></figure>`).join('')}</div><div class="cta"><a class="btn o" href="#certs" data-close>Back to awards</a></div>`;
  dlg.showModal();window.__lenis&&window.__lenis.stop();
  if(window.gsap&&!reduce)gsap.fromTo('#sdc>*',{y:18,autoAlpha:0},{y:0,autoAlpha:1,duration:.45,stagger:.05,ease:'power2.out'})}));
 $('#certlist').innerHTML=certs.map((c,i)=>`<article class="ce${i===0?' feat':''}" style="--g:${c[7]}"><div class="chead"><span class="logo" aria-hidden="true">${e(c[6])}</span><span class="iss">${e(c[5])}</span>${c[3]?`<svg class="ring" viewBox="0 0 44 44" role="img" aria-label="Score ${e(c[4])}"><circle cx="22" cy="22" r="18" class="bg"/><circle cx="22" cy="22" r="18" class="fg" data-p="${c[3]}"/><text x="22" y="26" text-anchor="middle">${c[3]}%</text></svg>`:''}</div><h3>${e(c[0])}</h3><p>${e(c[1])}</p><div class="ft"><span>${e(c[2])}${c[4]?' · '+e(c[4]):''}</span>${c[8]?`<a href="${e(c[8])}">Verify<span style="position:absolute;left:-9999px"> ${e(c[0])}</span> →</a>`:''}</div></article>`).join('');
@@ -736,7 +737,7 @@ const visIdx=()=>$$('.pj').filter(c=>!c.classList.contains('hide')).map(c=>+c.da
 const arrow=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const renderPj=i=>{pcur=i;const p=pj[i],c=gr[i%4],v=visIdx(),k=v.indexOf(i);
  pdlg.style.setProperty('--gr',c[0]);pdlg.style.setProperty('--sc',c[1]);
- $('#pdc').innerHTML=`<figure class="pd-fig${p[8]?' fit':''}"><img src="${e(p[6])}" alt="${e(p[7])}"><small>Click the image to zoom</small></figure>${p[9]?`<div class="pd-th" role="group" aria-label="Project images">${[[p[6],p[7]],...p[9]].map((m,j)=>`<button type="button" data-img="${j}" aria-pressed="${j?'false':'true'}" aria-label="Show image ${j+1}: ${e(m[1])}"><img src="${e(m[0])}" alt=""></button>`).join('')}</div>`:''}<div class="pd-m"><b>${e(p[0])}</b><span>${e(p[1])}</span></div><h3 id="pdt">${e(p[2])}</h3><p class="lead">${e(p[3])}</p><div class="chips">${p[4].split(',').map(t=>`<span>${e(t.trim())}</span>`).join('')}</div><div class="pd-foot"><a class="btn" href="${e(p[5])}">View the code on GitHub</a><a class="btn o" href="#contact" data-close>Discuss a similar project</a><div class="pd-nav"><button type="button" data-step="-1" aria-label="Previous project">${arrow('M15 6l-6 6 6 6')}</button><span>${k+1} / ${v.length}</span><button type="button" data-step="1" aria-label="Next project">${arrow('M9 6l6 6-6 6')}</button></div></div>`;
+ $('#pdc').innerHTML=`<figure class="pd-fig${p[8]?' fit':''}"><img loading="lazy" decoding="async" src="${e(p[6])}" alt="${e(p[7])}"><small>Click the image to zoom</small></figure>${p[9]?`<div class="pd-th" role="group" aria-label="Project images">${[[p[6],p[7]],...p[9]].map((m,j)=>`<button type="button" data-img="${j}" aria-pressed="${j?'false':'true'}" aria-label="Show image ${j+1}: ${e(m[1])}"><img loading="lazy" decoding="async" src="${e(m[0])}" alt=""></button>`).join('')}</div>`:''}<div class="pd-m"><b>${e(p[0])}</b><span>${e(p[1])}</span></div><h3 id="pdt">${e(p[2])}</h3><p class="lead">${e(p[3])}</p><div class="chips">${p[4].split(',').map(t=>`<span>${e(t.trim())}</span>`).join('')}</div><div class="pd-foot"><a class="btn" href="${e(p[5])}">View the code on GitHub</a><a class="btn o" href="#contact" data-close>Discuss a similar project</a><div class="pd-nav"><button type="button" data-step="-1" aria-label="Previous project">${arrow('M15 6l-6 6 6 6')}</button><span>${k+1} / ${v.length}</span><button type="button" data-step="1" aria-label="Next project">${arrow('M9 6l6 6-6 6')}</button></div></div>`;
  if(window.gsap&&!reduce)gsap.fromTo('#pdc>*',{y:14,autoAlpha:0},{y:0,autoAlpha:1,duration:.4,stagger:.04,ease:'power2.out'})};
 const openPj=(i,from)=>{pFrom=from||null;renderPj(i);if(!pdlg.open){pdlg.showModal();window.__lenis&&window.__lenis.stop()}};
 const stepPj=d=>{const v=visIdx();const k=v.indexOf(pcur);renderPj(v[(k+d+v.length)%v.length])};
@@ -752,7 +753,7 @@ pdlg.addEventListener('close',()=>{window.__lenis&&window.__lenis.start();pFrom&
 $('#pdx').addEventListener('click',()=>pdlg.close());
 const xdlg=$('#xdlg');let xcur=0,xFrom=null;
 const renderX=i=>{xcur=(i+rows.length)%rows.length;const r=rows[xcur],d=r[4],c=pal[xcur%4];xdlg.style.setProperty('--gr',c[0]);xdlg.style.setProperty('--sc',c[1]);
- $('#xdc').innerHTML=`<div class="xh"><div class="bdg" aria-hidden="true">${bd[xcur]}</div><div><h3 id="xdt">${e(r[1])}</h3><div class="xo">${e(r[2])}</div><div class="xmeta"><span>${e(r[0])}</span><span>${e(d.loc)}</span>${/now/.test(r[0])?'<span>Current role</span>':''}</div></div></div>${d.img.length?`<figure class="pd-fig"><img src="${e(d.img[0][0])}" alt="${e(d.img[0][1])}"><small>${e(d.img[0][1])}</small></figure>${d.img.length>1?`<div class="pd-th" role="group" aria-label="Photos">${d.img.map((m,j)=>`<button type="button" data-ximg="${j}" aria-pressed="${j?'false':'true'}" aria-label="Show photo ${j+1}: ${e(m[1])}"><img src="${e(m[0])}" alt=""></button>`).join('')}</div>`:''}`:''}<div class="xcols"><div><h4>What I did</h4><ul>${d.did.map(x=>`<li>${e(x)}</li>`).join('')}</ul></div><aside class="xab"><h4>About the organisation</h4><p>${e(d.about)}</p></aside></div><div class="pd-foot"><a class="btn" href="https://www.linkedin.com/in/asser-almasry/details/experience/">See it on LinkedIn</a><a class="btn o" href="#contact" data-close>Get in touch</a><div class="pd-nav"><button type="button" data-xstep="-1" aria-label="Previous role">${arrow('M15 6l-6 6 6 6')}</button><span>${(()=>{const v=visX();return (v.indexOf(xcur)+1||1)+' / '+(v.length||rows.length)})()}</span><button type="button" data-xstep="1" aria-label="Next role">${arrow('M9 6l6 6-6 6')}</button></div></div>`;
+ $('#xdc').innerHTML=`<div class="xh"><div class="bdg" aria-hidden="true">${bd[xcur]}</div><div><h3 id="xdt">${e(r[1])}</h3><div class="xo">${e(r[2])}</div><div class="xmeta"><span>${e(r[0])}</span><span>${e(d.loc)}</span>${/now/.test(r[0])?'<span>Current role</span>':''}</div></div></div>${d.img.length?`<figure class="pd-fig"><img loading="lazy" decoding="async" src="${e(d.img[0][0])}" alt="${e(d.img[0][1])}"><small>${e(d.img[0][1])}</small></figure>${d.img.length>1?`<div class="pd-th" role="group" aria-label="Photos">${d.img.map((m,j)=>`<button type="button" data-ximg="${j}" aria-pressed="${j?'false':'true'}" aria-label="Show photo ${j+1}: ${e(m[1])}"><img loading="lazy" decoding="async" src="${e(m[0])}" alt=""></button>`).join('')}</div>`:''}`:''}<div class="xcols"><div><h4>What I did</h4><ul>${d.did.map(x=>`<li>${e(x)}</li>`).join('')}</ul></div><aside class="xab"><h4>About the organisation</h4><p>${e(d.about)}</p></aside></div><div class="pd-foot"><a class="btn" href="https://www.linkedin.com/in/asser-almasry/details/experience/">See it on LinkedIn</a><a class="btn o" href="#contact" data-close>Get in touch</a><div class="pd-nav"><button type="button" data-xstep="-1" aria-label="Previous role">${arrow('M15 6l-6 6 6 6')}</button><span>${(()=>{const v=visX();return (v.indexOf(xcur)+1||1)+' / '+(v.length||rows.length)})()}</span><button type="button" data-xstep="1" aria-label="Next role">${arrow('M9 6l6 6-6 6')}</button></div></div>`;
  $('#xdc').scrollTop=0;
  if(window.gsap&&!reduce)gsap.fromTo('#xdc>*',{y:14,autoAlpha:0},{y:0,autoAlpha:1,duration:.4,stagger:.04,ease:'power2.out'})};
 const visX=()=>$$('#rows .r').filter(el=>!el.hidden).map(el=>+el.dataset.x);const stepX=d=>{const v=visX();const k=v.indexOf(xcur);renderX(v[((k<0?0:k)+d+v.length)%v.length])};
@@ -887,7 +888,6 @@ addEventListener('keydown',ev=>{
 
 if(window.gsap&&window.ScrollTrigger){
  gsap.registerPlugin(ScrollTrigger);
- if(window.Lenis&&!reduce){const lenis=new Lenis({lerp:.1,anchors:{offset:-84},prevent:n=>{const l=n&&n.closest&&n.closest('.log');return !!l&&l.scrollHeight>l.clientHeight+2}});window.__lenis=lenis;lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
  const mm=gsap.matchMedia();
  mm.add({ok:'(prefers-reduced-motion: no-preference)',wide:'(min-width: 900px)'},ctx=>{
   const {ok,wide}=ctx.conditions;
@@ -900,19 +900,11 @@ if(window.gsap&&window.ScrollTrigger){
    .from('.pic .frame',{scale:.94,autoAlpha:0,duration:1},0.5)
    .from('.pic .lbl',{x:-24,autoAlpha:0,duration:.6},1.1)
    .from('.nums .n',{y:40,autoAlpha:0,duration:.8,stagger:.08},0.9);
-  /* slow drifting ribbons, paused off-screen */
-  if(wide){const drift=gsap.timeline({repeat:-1,yoyo:true,defaults:{ease:'sine.inOut',duration:7}});
-  $$('.hero .wv').forEach((g,i)=>drift.to(g,{x:+g.dataset.d*36,y:-g.dataset.d*14,rotation:+g.dataset.d*.6,transformOrigin:'50% 50%'},i*.4));
-  ScrollTrigger.create({trigger:'.hero',start:'top bottom',end:'bottom top',onToggle:s=>s.isActive?drift.play():drift.pause()});}
-  gsap.to('.hero .waves',{yPercent:8,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
-  gsap.to('.wv2',{x:-60,duration:9,ease:'sine.inOut',repeat:-1,yoyo:true});
   const loop=gsap.to('#tr',{xPercent:-50,duration:40,ease:'none',repeat:-1});
-  const boost=gsap.quickTo(loop,'timeScale',{duration:.6,ease:'power2.out'});let rest;
-  ScrollTrigger.create({start:0,end:'max',onUpdate:s=>{boost(1+Math.abs(gsap.utils.clamp(-6,6,s.getVelocity()/300)));clearTimeout(rest);rest=setTimeout(()=>boost(1),160)}});
   $$('.cnt').forEach(el=>{const to=+el.dataset.to,dp=+(el.dataset.dp||0),suf=el.dataset.suf||'',o={v:0};
    gsap.to(o,{v:to,duration:1.6,ease:'power2.out',delay:1,scrollTrigger:{trigger:el,start:'top 95%',once:true},onUpdate:()=>{el.textContent=o.v.toFixed(dp)+suf},onComplete:()=>{el.textContent=to.toFixed(dp)+suf}})});
   $$('.ce .fg').forEach(c=>{const o={v:0};gsap.to(o,{v:c.dataset.p/100,duration:1.6,ease:'power3.out',scrollTrigger:{trigger:c,start:'top 92%',once:true},onUpdate:()=>c.style.setProperty('--p',o.v)})});
-  const rw=$('.rows');gsap.fromTo(rw,{'--tp':0},{'--tp':1,ease:'none',scrollTrigger:{trigger:rw,start:'top 75%',end:'bottom 70%',scrub:.6}});
+  const rw=$('.rows');gsap.fromTo(rw,{'--tp':0},{'--tp':1,ease:'none',scrollTrigger:{trigger:rw,start:'top 75%',end:'bottom 70%',scrub:true}});
   ScrollTrigger.batch('.r',{start:'top 92%',once:true,onEnter:b=>{gsap.fromTo(b,{autoAlpha:0,y:18},{autoAlpha:1,y:0,duration:.5,stagger:.06,ease:'power2.out',clearProps:'transform,opacity,visibility'});gsap.from(b.map(x=>x.querySelector('.dot')),{scale:0,duration:.6,stagger:.06,delay:.15,ease:'back.out(3)',clearProps:'transform'})}});
   const rowReveal=sel=>{const groups={};$$(sel).forEach(el=>{const k=Math.round(el.getBoundingClientRect().top+scrollY);(groups[k]=groups[k]||[]).push(el)});Object.values(groups).forEach(g=>gsap.from(g,{autoAlpha:0,y:24,duration:.55,ease:'power2.out',clearProps:'transform,opacity,visibility',scrollTrigger:{trigger:g[0],start:'top 96%',once:true}}))};
   rowReveal('.sv');rowReveal('.ce');rowReveal('.pb');
@@ -921,7 +913,7 @@ if(window.gsap&&window.ScrollTrigger){
   if(wide){
    const hz=$('#hz');
    const dist=()=>Math.max(0,hz.scrollWidth-window.innerWidth);
-   gsap.to(hz,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'#work',start:'top top',end:()=>'+='+Math.max(1,dist()),pin:true,scrub:1,invalidateOnRefresh:true}});
+   gsap.to(hz,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'#work',start:'top top',end:()=>'+='+Math.max(1,dist()),pin:true,scrub:.25,invalidateOnRefresh:true,anticipatePin:1}});
   }
   $$('.mag').forEach(b=>{const xt=gsap.quickTo(b,'x',{duration:.4,ease:'power3'}),yt=gsap.quickTo(b,'y',{duration:.4,ease:'power3'});
    b.addEventListener('pointermove',ev=>{const r=b.getBoundingClientRect();xt((ev.clientX-r.left-r.width/2)*.2);yt((ev.clientY-r.top-r.height/2)*.3)});
